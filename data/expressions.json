@@ -2088,5 +2088,45 @@
     "learned": "2026-11-30",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "spare",
+    "kind": "단어",
+    "pos": "n./adj.",
+    "meaning": "예비(품), 여분의",
+    "topic": "총무·시설",
+    "learned": "2026-12-01",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "replacement",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "대체자, 교체품",
+    "topic": "인사·노무",
+    "learned": "2026-12-01",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please do not ~. Please ~ it and keep it as ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~하지 마시고, ~해서 ~로 보관해 주세요",
+    "topic": "총무·시설",
+    "learned": "2026-12-01",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "~, so no new ~ is needed.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~하면 되니 새 ~는 필요 없습니다",
+    "topic": "구매·품의",
+    "learned": "2026-12-01",
+    "wrong": false,
+    "first_used": null
   }
 ]

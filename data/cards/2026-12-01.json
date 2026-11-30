@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-01",
+  "weekday": "화",
+  "note": "",
+  "routine": "새 단어 4분 → 새 패턴 4분 → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": []
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "spare",
+      "pos": "n./adj.",
+      "meaning": "예비(품), 여분의 — extra 대신",
+      "example": "Please collect the printer and keep it as a spare.",
+      "collocations": "a spare part / keep as a spare"
+    },
+    {
+      "word": "replacement",
+      "pos": "n.",
+      "meaning": "대체자, 교체품 — new person 대신",
+      "example": "Truc Linh is working as a replacement while Hieu is on leave.",
+      "collocations": "a replacement for ~ / find a replacement"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Please do not ~. Please ~ it and keep it as ~.",
+      "meaning": "~하지 마시고, ~해서 ~로 보관해 주세요 (하지 말 것과 대신 할 것을 한 번에 지시)",
+      "skeleton": "Please do not + [동사]. Please + [동사] + it and keep it as + [명사]",
+      "email": "Please do not reassign the printer. Please collect it and keep it as a spare.",
+      "spoken": "Don't give it out. Just keep it as a spare."
+    },
+    {
+      "pattern": "~, so no new ~ is needed.",
+      "meaning": "~하면 되니 새 ~는 필요 없습니다 (기존 것을 돌려 써서 구매를 막을 때)",
+      "skeleton": "[기존 해결책], so no new + [명사] + is needed",
+      "email": "Please use L011 for now, so no new PC is needed.",
+      "spoken": "Use this one, so we don't need a new one."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "11/28 보낸 메일(QA PC 재배정·예비 프린터 보관, 화물보험 견적 확인)에서 고름. 새 메일이 없어 11/28 메일을 다시 썼음. 보완 칸은 보완목록이 비어 생략."
+}
