@@ -1,0 +1,71 @@
+{
+  "date": "2026-11-30",
+  "weekday": "월",
+  "note": "",
+  "routine": "새 단어 5분(예문 소리 내어 2번) → 패턴 5분(뼈대에 내 문장 넣기) → 보완 3분(옮겨 적기) → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": []
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "withdraw",
+      "pos": "v.",
+      "meaning": "(요청서·신청 등을) 철회하다, 취소하다 — cancel 대신",
+      "example": "Please withdraw the PR and update the register.",
+      "collocations": "withdraw a request / withdraw the PR"
+    },
+    {
+      "word": "coverage",
+      "pos": "n.",
+      "meaning": "(보험의) 보장 범위 — what is insured 대신",
+      "example": "Please check the coverage of the truck cargo insurance.",
+      "collocations": "insurance coverage / full coverage"
+    },
+    {
+      "word": "incur",
+      "pos": "v.",
+      "meaning": "(비용·손해가) 발생하다, 떠안다 — have cost 대신",
+      "example": "The worker should not incur any cost for the first aid.",
+      "collocations": "incur a cost / incur a penalty"
+    },
+    {
+      "word": "outsource",
+      "pos": "v.",
+      "meaning": "외주를 주다, 외부 업체에 맡기다 — ask outside company 대신",
+      "example": "Please list the items that we must outsource to a supplier.",
+      "collocations": "outsource the work / outsource to a supplier"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Please split ~ into ~ groups: ~ and ~.",
+      "meaning": "~를 ~와 ~ 두 그룹으로 나눠 주세요 (항목을 담당·방식별로 나눠 달라고 할 때)",
+      "skeleton": "Please split + [명사] + into two groups: + [A] + and + [B]",
+      "email": "Please split the maintenance items into two groups: items our staff can do and items a supplier must do.",
+      "spoken": "Can you split them into two groups?"
+    },
+    {
+      "pattern": "We do not need ~. We only need ~ for ~.",
+      "meaning": "~는 필요 없고, ~에 대한 ~만 필요합니다 (견적·보험의 불필요한 항목을 걷어 낼 때)",
+      "skeleton": "We do not need + [명사]. We only need + [명사] + for + [명사/동명사]",
+      "email": "We do not need the air rate. We only need insurance for truck transport.",
+      "spoken": "We don't need that. We only need this part."
+    },
+    {
+      "pattern": "Thank you for ~ing so quickly. Please also ~.",
+      "meaning": "빠르게 ~해 주셔서 감사합니다. ~도 같이 처리해 주세요 (칭찬 뒤에 추가 요청을 붙일 때)",
+      "skeleton": "Thank you for + [동사ing] + so quickly. Please also + [동사원형]",
+      "email": "Thank you for moving this forward so quickly. Please also explain the process to the workers.",
+      "spoken": "Thanks for the quick update. Can you also do this one?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "11/28 보낸 메일(소방설비 유지보수 항목 분리, QA PC 재배정·PR 철회, 화물보험 견적 확인, 산재 의료비 새 절차, 응급처치 교육 인원 조정)에서 고름. 받은 메일은 따로 읽지 않음. 보완 칸은 일괄 점검 채점 전이라 생략."
+}
