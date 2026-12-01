@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-02",
+  "weekday": "수",
+  "note": "",
+  "routine": "새 단어 6분 → 새 패턴 5분 → 보완 3분 → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "feasible",
+        "answer": "실행 가능한",
+        "flag": "보완"
+      },
+      {
+        "prompt": "negotiate",
+        "answer": "(가격·조건을) 협상하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "outstanding",
+        "answer": "아직 처리·제출되지 않은",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "uneven",
+      "pos": "adj.",
+      "meaning": "평평하지 않은, 울퉁불퉁한 — not flat 대신",
+      "example": "The walkway is uneven, and trolleys get stuck.",
+      "collocations": "an uneven surface / uneven ground"
+    },
+    {
+      "word": "drainage",
+      "pos": "n.",
+      "meaning": "배수(시설) — water out 대신",
+      "example": "Water pools here because there is no drainage.",
+      "collocations": "a drainage channel / improve the drainage"
+    },
+    {
+      "word": "hazard",
+      "pos": "n.",
+      "meaning": "위험 요소 — danger 대신",
+      "example": "The wet floor is a safety hazard for the workers.",
+      "collocations": "a safety hazard / pose a hazard"
+    },
+    {
+      "word": "amend",
+      "pos": "v.",
+      "meaning": "(문서·내용을) 수정하다 — correct 대신",
+      "example": "Please amend the report and resend it today.",
+      "collocations": "amend a report / amend the plan"
+    },
+    {
+      "word": "cumulative",
+      "pos": "adj.",
+      "meaning": "누적의 — total so far 대신",
+      "example": "The cumulative usage this month is 19,563 kg.",
+      "collocations": "a cumulative total / cumulative cost"
+    },
+    {
+      "word": "variance",
+      "pos": "n.",
+      "meaning": "차이, 편차(예상과 실제) — difference 대신",
+      "example": "Please explain the variance between the two quotes.",
+      "collocations": "a variance of ~% / explain the variance"
+    },
+    {
+      "word": "shortfall",
+      "pos": "n.",
+      "meaning": "부족분, 모자란 양 — not enough 대신",
+      "example": "Please tell me the shortfall in working hours.",
+      "collocations": "cover a shortfall / a shortfall of ~"
+    },
+    {
+      "word": "capacity",
+      "pos": "n.",
+      "meaning": "용량, 수용 능력 — size 대신",
+      "example": "Please send the pump capacity from the nameplate.",
+      "collocations": "at full capacity / the capacity of ~"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Please do the ~ things below by ~.",
+      "meaning": "아래 ~가지를 ~까지 해 주세요 (번호로 할 일을 한꺼번에 지시)",
+      "skeleton": "Please do the + [숫자] + things below by + [날짜]",
+      "email": "Please do the 2 things below by Dec 3.",
+      "spoken": "Please do these two things by Thursday."
+    },
+    {
+      "pattern": "Every time ~, ~.",
+      "meaning": "~할 때마다 ~합니다 (반복되는 문제 설명)",
+      "skeleton": "Every time + [주어][동사], + [주어][동사]",
+      "email": "Every time it rains, water pools here and trolleys cannot pass.",
+      "spoken": "It happens every time it rains."
+    },
+    {
+      "pattern": "I would like to ~ in the area marked in ~.",
+      "meaning": "~로 표시한 구역에서 ~하고 싶습니다 (사진·도면 표시 구역 요청)",
+      "skeleton": "I would like to + [동사] + in the area marked in + [색/그림]",
+      "email": "I would like to raise the floor in the area marked in red in the attached photos.",
+      "spoken": "I want to raise the floor in the red area."
+    },
+    {
+      "pattern": "Please correct the points below and resend by ~.",
+      "meaning": "아래 사항을 고쳐서 ~까지 다시 보내 주세요",
+      "skeleton": "Please correct the points below and resend + by + [시한]",
+      "email": "Please correct the points below and resend today.",
+      "spoken": "Fix these points and send it again today."
+    },
+    {
+      "pattern": "If any ~ is difficult, please add what is needed.",
+      "meaning": "어려운 ~가 있으면 필요한 것을 추가해 주세요",
+      "skeleton": "If any + [명사] + is difficult, please add what is needed (~)",
+      "email": "If any item is difficult, please add what is needed, such as tools or training.",
+      "spoken": "If something is hard, tell me what you need."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "11/30 보낸 메일(식당 앞 보행로 바닥 보수, 소방설비 점검, 보일러 급수펌프 견적, 근무시간·급여자료 수정, 화목 원장)에서 고름."
+}

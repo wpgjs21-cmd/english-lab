@@ -2128,5 +2128,135 @@
     "learned": "2026-12-01",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "uneven",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "평평하지 않은, 울퉁불퉁한",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "drainage",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "배수(시설)",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "hazard",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "위험 요소",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "amend",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(문서·내용을) 수정하다",
+    "topic": "본사 보고",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "cumulative",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "누적의",
+    "topic": "본사 보고",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "variance",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "차이, 편차(예상과 실제)",
+    "topic": "구매·품의",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "shortfall",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "부족분, 모자란 양",
+    "topic": "인사·노무",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "capacity",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "용량, 수용 능력",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please do the ~ things below by ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "아래 ~가지를 ~까지 해 주세요",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Every time ~, ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~할 때마다 ~합니다",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I would like to ~ in the area marked in ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~로 표시한 구역에서 ~하고 싶습니다",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please correct the points below and resend by ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "아래 사항을 고쳐서 ~까지 다시 보내 주세요",
+    "topic": "본사 보고",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "If any ~ is difficult, please add what is needed.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "어려운 ~가 있으면 필요한 것을 추가해 주세요",
+    "topic": "총무·시설",
+    "learned": "2026-12-02",
+    "wrong": false,
+    "first_used": null
   }
 ]
