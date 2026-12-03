@@ -2258,5 +2258,135 @@
     "learned": "2026-12-02",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "rotation",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "순환 근무, 돌아가며 맡기",
+    "topic": "인사·노무",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "lead time",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(주문~납품) 소요 기간",
+    "topic": "구매·품의",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "slot",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(일정의) 빈 시간, 자리",
+    "topic": "총무·시설",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "installment",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "분할 납부(회차)",
+    "topic": "본사 보고",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "renew",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(계약을) 갱신하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "root cause",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "근본 원인",
+    "topic": "총무·시설",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "intermittent",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "간헐적인, 됐다 안 됐다 하는",
+    "topic": "총무·시설",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "alternative",
+    "kind": "단어",
+    "pos": "adj./n.",
+    "meaning": "대체의, 대안",
+    "topic": "구매·품의",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "It would help ~ to ~, so (that) they can ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~가 ~하면 ~할 수 있어 도움이 될 것 같습니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "If ~ is correct, just reply \"OK\". If not, please ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "맞으면 \"OK\"만 회신, 아니면 ~해 주세요",
+    "topic": "회의·대화",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "To proceed, please ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "진행하려면 ~해 주세요",
+    "topic": "구매·품의",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Was ~ caused by A or by B?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~가 A 때문인가요, B 때문인가요?",
+    "topic": "총무·시설",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please ~ only after ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~한 뒤에만 ~해 주세요",
+    "topic": "수출입·통관",
+    "learned": "2026-12-03",
+    "wrong": false,
+    "first_used": null
   }
 ]

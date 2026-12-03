@@ -1,0 +1,124 @@
+{
+  "date": "2026-12-03",
+  "weekday": "목",
+  "note": "",
+  "routine": "새 단어 6분 → 새 패턴 5분 → 보완 3분 → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "I'm following up on ~",
+        "answer": "~ 건으로 다시 연락드립니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "If ~, we could ~ first.",
+        "answer": "~하면 우선 ~부터 해 볼 수 있습니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "rotation",
+      "pos": "n.",
+      "meaning": "순환 근무, 돌아가며 맡기 — work at other steps 대신",
+      "example": "Job rotation helps QC staff understand the whole flow.",
+      "collocations": "job rotation / on a rotation basis"
+    },
+    {
+      "word": "lead time",
+      "pos": "n.",
+      "meaning": "(주문~납품) 소요 기간 — 30 days from PO 대신",
+      "example": "The lead time for the new belt is 30 days from the PO date.",
+      "collocations": "a lead time of ~ days / shorten the lead time"
+    },
+    {
+      "word": "slot",
+      "pos": "n.",
+      "meaning": "(일정의) 빈 시간, 자리 — available date 대신",
+      "example": "Please ask the supplier for an installation slot in early January.",
+      "collocations": "a time slot / book a slot"
+    },
+    {
+      "word": "installment",
+      "pos": "n.",
+      "meaning": "분할 납부(회차) — part payment 대신",
+      "example": "We paid the second installment for the machine in October.",
+      "collocations": "pay in installments / the final installment"
+    },
+    {
+      "word": "renew",
+      "pos": "v.",
+      "meaning": "(계약을) 갱신하다 — extend again 대신",
+      "example": "We plan to renew the waste collection contract for 2027.",
+      "collocations": "renew a contract / renew for one year"
+    },
+    {
+      "word": "root cause",
+      "pos": "n.",
+      "meaning": "근본 원인 — real reason 대신",
+      "example": "Please find the root cause before we replace the recorder.",
+      "collocations": "find the root cause / root cause analysis"
+    },
+    {
+      "word": "intermittent",
+      "pos": "adj.",
+      "meaning": "간헐적인, 됐다 안 됐다 하는 — sometimes 대신",
+      "example": "The printer has an intermittent problem with faint lines.",
+      "collocations": "an intermittent fault / intermittent errors"
+    },
+    {
+      "word": "alternative",
+      "pos": "adj./n.",
+      "meaning": "대체의, 대안 — new / other 대신",
+      "example": "Please find an alternative supplier for the ink by Dec 15.",
+      "collocations": "an alternative supplier / as an alternative"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "It would help ~ to ~, so (that) they can ~.",
+      "meaning": "~가 ~하면 ~할 수 있어 도움이 될 것 같습니다 (부드러운 제안)",
+      "skeleton": "It would help + [사람] + to + [동사원형], so they can + [동사원형]",
+      "email": "It would help QC staff to work at the next step, so they can see the whole flow.",
+      "spoken": "I think it'll help them to try the next step."
+    },
+    {
+      "pattern": "If ~ is correct, just reply \"OK\". If not, please ~.",
+      "meaning": "맞으면 \"OK\"만 회신, 아니면 ~해 주세요 (확인 요청을 짧게)",
+      "skeleton": "If + [명사] + is correct, just reply \"OK\". If not, please + [동사원형]",
+      "email": "If the list is correct, just reply \"OK\". If not, please correct it in the file.",
+      "spoken": "If it's right, just say OK. If not, fix it."
+    },
+    {
+      "pattern": "To proceed, please ~.",
+      "meaning": "진행하려면 ~해 주세요 (진행 조건 제시)",
+      "skeleton": "To proceed, please + [동사원형] + (by + [날짜])",
+      "email": "To proceed, please send the 2027 quotation by Friday.",
+      "spoken": "To move forward, I need the quotation first."
+    },
+    {
+      "pattern": "Was ~ caused by A or by B?",
+      "meaning": "~가 A 때문인가요, B 때문인가요? (원인 확인)",
+      "skeleton": "Was + [문제] + caused by + [A] + or by + [B]?",
+      "email": "Was the freeze caused by the hard disk or by the recorder itself?",
+      "spoken": "Was it the disk or the recorder?"
+    },
+    {
+      "pattern": "Please ~ only after ~.",
+      "meaning": "~한 뒤에만 ~해 주세요 (순서 규칙 지시)",
+      "skeleton": "Please + [동사원형] + only after + [명사 / 주어+동사]",
+      "email": "Please book the truck only after my OK on Zalo.",
+      "spoken": "Only book it after I say OK."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/1~12/2 보낸 메일(설비 벨트 설치 일정, QC/QA 순환 근무 제안, 기계 지급 내역 확인, 폐기물 수거 계약 갱신, CCTV 녹화 누락, 잉크 공급처 교체, 트럭 예약 규칙)에서 고름."
+}
