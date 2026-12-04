@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-04",
+  "weekday": "금",
+  "note": "",
+  "routine": "새 단어 6분 → 새 패턴 5분 → 보완 3분 → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Rather than ~ing, please ~.",
+        "answer": "~하지 말고 ~해 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "This represents an increase of ~% compared with ~.",
+        "answer": "~ 대비 ~% 인상입니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "I'd like to understand why ~ before ~.",
+        "answer": "~ 전에 왜 ~인지 알고 싶습니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "sum insured",
+      "pos": "n.",
+      "meaning": "보험 가입 금액 — insurance amount 대신",
+      "example": "Please ask what sum insured they use for one truck.",
+      "collocations": "the sum insured / increase the sum insured"
+    },
+    {
+      "word": "exclusion",
+      "pos": "n.",
+      "meaning": "(보험·계약의) 보장 제외 항목 — not covered things 대신",
+      "example": "Please list the main exclusions in the same table.",
+      "collocations": "an exclusion clause / main exclusions"
+    },
+    {
+      "word": "seasonal",
+      "pos": "adj.",
+      "meaning": "계절적인, 특정 시기만의 — only Sep to Dec 대신",
+      "example": "Can we buy seasonal cover for the rainy months only?",
+      "collocations": "seasonal cover / seasonal demand"
+    },
+    {
+      "word": "declare",
+      "pos": "v.",
+      "meaning": "(물품·금액을) 신고하다 — tell / report 대신",
+      "example": "Do we have to declare every shipment to the insurer?",
+      "collocations": "declare a shipment / declared value"
+    },
+    {
+      "word": "take-home pay",
+      "pos": "n.",
+      "meaning": "(세금·보험 뺀) 실수령액 — money they get 대신",
+      "example": "Short-term workers have higher take-home pay but no pension.",
+      "collocations": "monthly take-home pay / a gap in take-home pay"
+    },
+    {
+      "word": "entitled to",
+      "pos": "adj.",
+      "meaning": "~을 받을 자격이 있는 — can get 대신",
+      "example": "Regular workers are entitled to maternity and sick leave pay.",
+      "collocations": "be entitled to a benefit / fully entitled"
+    },
+    {
+      "word": "target price",
+      "pos": "n.",
+      "meaning": "목표 단가 — price we want 대신",
+      "example": "Our target price is below the old quotation.",
+      "collocations": "set a target price / meet the target price"
+    },
+    {
+      "word": "accommodation",
+      "pos": "n.",
+      "meaning": "숙소, 숙박 — hotel / room 대신",
+      "example": "Please arrange accommodation near the factory for 3 nights.",
+      "collocations": "arrange accommodation / accommodation cost"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Could you confirm in writing that ~?",
+      "meaning": "~라는 점을 서면으로 확인해 주시겠어요? (말로 들은 조건 굳히기)",
+      "skeleton": "Could you confirm in writing that + [주어][동사]?",
+      "email": "Could you confirm in writing that the rate covers loading and unloading?",
+      "spoken": "Can you put that in writing for me?"
+    },
+    {
+      "pattern": "Can we ~ only for ~, not ~?",
+      "meaning": "~ 말고 ~에만 ~할 수 있나요? (범위 줄이기 문의)",
+      "skeleton": "Can we + [동사원형] + only for + [범위], not + [전체]?",
+      "email": "Can we buy insurance only for the rainy season, not all year?",
+      "spoken": "Can we just do it for those months?"
+    },
+    {
+      "pattern": "~ is fine as ~. For ~, please keep only ~.",
+      "meaning": "~는 ~로는 괜찮습니다. ~에는 ~만 남겨 주세요 (용도별로 걸러 주기)",
+      "skeleton": "[자료] + is fine as + [용도]. For + [다른 용도], please keep only + [핵심]",
+      "email": "The Excel file is fine as backup. For the banner, please keep only 3 points.",
+      "spoken": "The file is OK as backup. Just keep 3 points on the banner."
+    },
+    {
+      "pattern": "Please aim for ~ or below.",
+      "meaning": "~ 이하를 목표로 해 주세요 (가격·수치 목표 제시)",
+      "skeleton": "Please aim for + [금액·수치] + or below",
+      "email": "Please aim for the old unit price or below when you ask the suppliers.",
+      "spoken": "Try to get it at that price or lower."
+    },
+    {
+      "pattern": "I asked for ~ on ~, but it was missing.",
+      "meaning": "~에 ~를 요청했는데 빠져 있었습니다 (누락 지적)",
+      "skeleton": "I asked for + [자료] + on + [날짜], but it was missing",
+      "email": "I asked for the annual premium on Nov 25, but it was missing.",
+      "spoken": "I asked for this last week, but it's not here."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/2~12/3 보낸 메일(화물 보험 견적 비교, 단기직·정규직 비교 배너, 외주 현황 11월 갱신, 콘센트 안전마개 견적 요청, 교육 방문자 숙소·차량 예약)에서 고름."
+}

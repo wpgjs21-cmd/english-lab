@@ -2388,5 +2388,135 @@
     "learned": "2026-12-03",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "sum insured",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "보험 가입 금액",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "exclusion",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(보험·계약의) 보장 제외 항목",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "seasonal",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "계절적인, 특정 시기만의",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "declare",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(물품·금액을) 신고하다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "take-home pay",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(세금·보험 뺀) 실수령액",
+    "topic": "인사·노무",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "entitled to",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "~을 받을 자격이 있는",
+    "topic": "인사·노무",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "target price",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "목표 단가",
+    "topic": "구매·품의",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "accommodation",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "숙소, 숙박",
+    "topic": "총무·시설",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Could you confirm in writing that ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~라는 점을 서면으로 확인해 주시겠어요?",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Can we ~ only for ~, not ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~ 말고 ~에만 ~할 수 있나요?",
+    "topic": "수출입·통관",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "~ is fine as ~. For ~, please keep only ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~는 ~로는 괜찮습니다. ~에는 ~만 남겨 주세요",
+    "topic": "인사·노무",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please aim for ~ or below.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~ 이하를 목표로 해 주세요",
+    "topic": "구매·품의",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I asked for ~ on ~, but it was missing.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~에 ~를 요청했는데 빠져 있었습니다",
+    "topic": "회의·대화",
+    "learned": "2026-12-04",
+    "wrong": false,
+    "first_used": null
   }
 ]
