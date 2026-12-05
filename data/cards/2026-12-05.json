@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-05",
+  "weekday": "토",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 새 패턴 5분(뼈대에 내 문장 넣기) → 보완 3분(옮겨 적기) → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "feasible",
+        "answer": "실행 가능한",
+        "flag": "보완"
+      },
+      {
+        "prompt": "negotiate",
+        "answer": "(가격·조건을) 협상하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "outstanding",
+        "answer": "아직 처리·제출되지 않은",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "alternately",
+      "pos": "adv.",
+      "meaning": "번갈아, 교대로 — one by one / take turns 대신",
+      "example": "Do the 2 feed pumps run alternately or together?",
+      "collocations": "run alternately / work alternately"
+    },
+    {
+      "word": "ballpark",
+      "pos": "adj.",
+      "meaning": "대략의, 어림잡은 — rough 대신",
+      "example": "Please give me a ballpark price before the formal quotation.",
+      "collocations": "a ballpark figure / a ballpark price"
+    },
+    {
+      "word": "rule out",
+      "pos": "v.",
+      "meaning": "(원인·가능성을) 배제하다 — not the cause 대신",
+      "example": "We can rule out the switch, so the recorder is the problem.",
+      "collocations": "rule out a cause / rule out the option"
+    },
+    {
+      "word": "frequency",
+      "pos": "n.",
+      "meaning": "빈도, 횟수 — how often 대신",
+      "example": "Please check the collection frequency in the new contract.",
+      "collocations": "collection frequency / reduce the frequency"
+    },
+    {
+      "word": "retention period",
+      "pos": "n.",
+      "meaning": "보관 기간 — keep time 대신",
+      "example": "The CCTV retention period must be at least 90 days.",
+      "collocations": "a retention period of 90 days / meet the retention period"
+    },
+    {
+      "word": "trial",
+      "pos": "n.",
+      "meaning": "시험 사용, 시범 — test 대신",
+      "example": "Can we use the new covers on one line as a trial first?",
+      "collocations": "on a trial basis / a trial run"
+    },
+    {
+      "word": "VAT-inclusive",
+      "pos": "adj.",
+      "meaning": "부가세 포함의 — VAT included 대신",
+      "example": "Please send the VAT-inclusive total for each voltage.",
+      "collocations": "a VAT-inclusive price / VAT-exclusive"
+    },
+    {
+      "word": "downtime",
+      "pos": "n.",
+      "meaning": "(설비) 가동 중지 시간 — time the machine stops 대신",
+      "example": "The pump change will cause one day of boiler downtime.",
+      "collocations": "reduce downtime / planned downtime"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Please go ahead with ~ without waiting for ~.",
+      "meaning": "~을 기다리지 말고 ~을 먼저 진행해 주세요 (막힌 일 풀어 주기)",
+      "skeleton": "Please go ahead with + [일] + without waiting for + [다른 결정]",
+      "email": "Please go ahead with the HDD purchase without waiting for the recorder decision.",
+      "spoken": "Just go ahead. Don't wait for that."
+    },
+    {
+      "pattern": "For now, ~ is enough. We can ~ later.",
+      "meaning": "지금은 ~면 충분합니다. ~은 나중에 해도 됩니다 (요청 범위 줄이기)",
+      "skeleton": "For now, + [작은 것] + is enough. We can + [동사원형] + later",
+      "email": "For now, a rough price range is enough. We can get formal quotes later.",
+      "spoken": "That's enough for now. We can do the rest later."
+    },
+    {
+      "pattern": "Does the price include ~?",
+      "meaning": "가격에 ~이 포함되어 있나요? (견적 조건 확인)",
+      "skeleton": "Does the price include + [항목]?",
+      "email": "Does the price include VAT and the delivery fee?",
+      "spoken": "Is delivery in that price?"
+    },
+    {
+      "pattern": "Could you check whether ~ can do the same?",
+      "meaning": "~도 똑같이 할 수 있는지 확인해 주시겠어요? (다른 곳 사례 적용)",
+      "skeleton": "Could you check whether + [주어] + can do the same?",
+      "email": "Another factory collects every 3 months. Could you check whether we can do the same?",
+      "spoken": "Can we do it the same way here?"
+    },
+    {
+      "pattern": "Please tell me how many ~ and when you can finish.",
+      "meaning": "~이 몇 개인지와 언제 끝낼 수 있는지 알려 주세요 (작업량·기한 동시에 받기)",
+      "skeleton": "Please tell me how many + [명사] + and when you can finish",
+      "email": "Please tell me how many racks are left and when you can finish.",
+      "spoken": "How many are left, and when can you finish?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/3~12/4 보낸 메일(보일러 펌프 견적 질문, CCTV 녹화기 교체 검토, 안전마개 견적 회신, 폐기물 수거 단가, 원단 랙 정리 지시)에서 고름."
+}

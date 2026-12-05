@@ -2518,5 +2518,135 @@
     "learned": "2026-12-04",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "alternately",
+    "kind": "단어",
+    "pos": "adv.",
+    "meaning": "번갈아, 교대로",
+    "topic": "총무·시설",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "ballpark",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "대략의, 어림잡은",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "rule out",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(원인·가능성을) 배제하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "frequency",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "빈도, 횟수",
+    "topic": "총무·시설",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "retention period",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "보관 기간",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "trial",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "시험 사용, 시범",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "VAT-inclusive",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "부가세 포함의",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "downtime",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(설비) 가동 중지 시간",
+    "topic": "총무·시설",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please go ahead with ~ without waiting for ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~을 기다리지 말고 ~을 먼저 진행해 주세요",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "For now, ~ is enough. We can ~ later.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "지금은 ~면 충분합니다. ~은 나중에 해도 됩니다",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Does the price include ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "가격에 ~이 포함되어 있나요?",
+    "topic": "구매·품의",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Could you check whether ~ can do the same?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~도 똑같이 할 수 있는지 확인해 주시겠어요?",
+    "topic": "총무·시설",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please tell me how many ~ and when you can finish.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~이 몇 개인지와 언제 끝낼 수 있는지 알려 주세요",
+    "topic": "수출입·통관",
+    "learned": "2026-12-05",
+    "wrong": false,
+    "first_used": null
   }
 ]
