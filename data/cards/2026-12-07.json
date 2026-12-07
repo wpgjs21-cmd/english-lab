@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-07",
+  "weekday": "월",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 새 패턴 5분(뼈대에 내 문장 넣기) → 보완 3분(옮겨 적기) → 오늘의 점검 10개(구글 문서에 직접 답 쓰기) 5분 → 오늘 쓸 표현 1개 골라 실제 메일에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "I'm following up on ~",
+        "answer": "~ 건으로 다시 연락드립니다 (회신 재촉)",
+        "flag": "보완"
+      },
+      {
+        "prompt": "If ~, we could ~ first.",
+        "answer": "~하면 우선 ~부터 해 볼 수 있습니다 (단계적 제안)",
+        "flag": "보완"
+      },
+      {
+        "prompt": "receipt",
+        "answer": "수령, 받음",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "double-count",
+      "pos": "v.",
+      "meaning": "이중으로 집계하다",
+      "example": "Please check whether the Dec plan double-counts the 3 moved POs.",
+      "collocations": "double-count the qty / avoid double-counting"
+    },
+    {
+      "word": "balance",
+      "pos": "n.",
+      "meaning": "잔량, 남은 수량",
+      "example": "We shipped part of the order in Nov, and the balance will go in Dec.",
+      "collocations": "the remaining balance / balance qty"
+    },
+    {
+      "word": "free up",
+      "pos": "v.",
+      "meaning": "(공간·시간을) 비워 확보하다",
+      "example": "Please free up space on the C: drive before we buy a new SSD.",
+      "collocations": "free up space / free up time"
+    },
+    {
+      "word": "end-of-life",
+      "pos": "adj.",
+      "meaning": "단종된, 제조사 지원이 끝난",
+      "example": "The NVR is end-of-life, so we cannot update the firmware.",
+      "collocations": "an end-of-life product / reach end of life"
+    },
+    {
+      "word": "surcharge",
+      "pos": "n.",
+      "meaning": "할증료, 추가 요금",
+      "example": "Does the HCM price already include the 5% fuel surcharge?",
+      "collocations": "fuel surcharge / add a surcharge"
+    },
+    {
+      "word": "detention",
+      "pos": "n.",
+      "meaning": "(컨테이너) 지체료, 반납 지연 요금",
+      "example": "How much is the detention charge per day after the free days?",
+      "collocations": "free detention days / detention charge"
+    },
+    {
+      "word": "rounding",
+      "pos": "n.",
+      "meaning": "반올림(에서 생기는 차이)",
+      "example": "Values like 0.0799 come from rounding, so please key in 8%.",
+      "collocations": "a rounding difference / rounding error"
+    },
+    {
+      "word": "effective date",
+      "pos": "n.",
+      "meaning": "(가격·규정의) 적용 시작일",
+      "example": "Please send the new quotation with the effective date of the price.",
+      "collocations": "the effective date / effective from Dec 1"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "~ shows A, but ~ shows B. Which one is correct?",
+      "meaning": "자료끼리 숫자가 다를 때 어느 쪽이 맞는지 묻기",
+      "skeleton": "[자료1] + shows + [숫자1], but + [자료2] + shows + [숫자2]. Which one is correct?",
+      "email": "The plan sheet shows 900 pcs, but the order sheet shows 850 pcs. Which one is correct?",
+      "spoken": "These two numbers are different. Which one is right?"
+    },
+    {
+      "pattern": "Before we buy ~, please check ~ first.",
+      "meaning": "사기 전에 먼저 ~부터 점검해 주세요",
+      "skeleton": "Before we buy + [물건], please check + [점검 대상] + first",
+      "email": "Before we buy a new SSD, please check the free space on C: first.",
+      "spoken": "Let's check that first before we buy anything."
+    },
+    {
+      "pattern": "[N] of the [N] items are still open.",
+      "meaning": "~건 중 ~건이 아직 미결입니다",
+      "skeleton": "[숫자] + of the + [숫자] + items + are still open",
+      "email": "4 of the 6 items in the list are still open.",
+      "spoken": "Four items are still open."
+    },
+    {
+      "pattern": "If it is still ~, please ~.",
+      "meaning": "(조치 후에도) 그래도 ~하면 ~해 주세요",
+      "skeleton": "If it is still + [형용사], please + [동사원형]",
+      "email": "If it is still slow after the cleanup, please get one more quotation.",
+      "spoken": "If it's still slow, get another quote."
+    },
+    {
+      "pattern": "Please recalculate ~ based on ~.",
+      "meaning": "~ 기준으로 ~를 다시 계산해 주세요",
+      "skeleton": "Please recalculate + [대상] + based on + [새 기준]",
+      "email": "Please recalculate the storage based on 1.2 Mbps, not 2 Mbps.",
+      "spoken": "Can you redo the numbers with 1.2?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "지난 이틀 보낸 메일(선적계획 수량 확인, 트럭 견적 미결 건, CCTV 저장용량 재계산, PC 부품 구매 전 점검, VAT 세율 입력, 소모품 견적 회신)에서 고름."
+}
