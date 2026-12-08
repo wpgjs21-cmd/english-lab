@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-08",
+  "weekday": "화",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Rather than ~ing, please ~.",
+        "answer": "~하지 말고 ~해 주세요 (다른 방식으로 해 달라고 할 때)",
+        "flag": "보완"
+      },
+      {
+        "prompt": "This represents an increase of ~% compared with ~.",
+        "answer": "~ 대비 ~% 인상입니다 (본사 보고에서 증감 설명)",
+        "flag": "보완"
+      },
+      {
+        "prompt": "I'd like to understand why ~ before ~.",
+        "answer": "~ 전에 왜 ~인지 알고 싶습니다 (결정 전에 원인 확인)",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "deteriorate",
+      "pos": "v.",
+      "meaning": "나빠지다, 성능이 떨어지다",
+      "example": "The pump has deteriorated, so the refill time is now over 10 minutes.",
+      "collocations": "deteriorate over time / a deteriorating pump"
+    },
+    {
+      "word": "recurring",
+      "pos": "adj.",
+      "meaning": "반복해서 생기는",
+      "example": "The low water alarm is a recurring problem, a few times a day.",
+      "collocations": "a recurring issue / recurring costs"
+    },
+    {
+      "word": "cost-effective",
+      "pos": "adj.",
+      "meaning": "비용 대비 효과적인",
+      "example": "Please check if repair is more cost-effective than replacement.",
+      "collocations": "a cost-effective option / more cost-effective"
+    },
+    {
+      "word": "deactivate",
+      "pos": "v.",
+      "meaning": "(계정을) 비활성화하다",
+      "example": "Please deactivate the accounts of staff who have resigned.",
+      "collocations": "deactivate an account / deactivated users"
+    },
+    {
+      "word": "leaver",
+      "pos": "n.",
+      "meaning": "퇴사자",
+      "example": "Please check the leavers list with HR before you delete any account.",
+      "collocations": "a leavers list / recent leavers"
+    },
+    {
+      "word": "exempt",
+      "pos": "adj.",
+      "meaning": "(대상에서) 제외된, 면제된",
+      "example": "Staff on maternity leave are exempt from the password change.",
+      "collocations": "exempt from ~ / tax-exempt"
+    },
+    {
+      "word": "overlook",
+      "pos": "v.",
+      "meaning": "(실수로) 빠뜨리다, 놓치다",
+      "example": "Please make sure we did not overlook any cost in the 2027 budget.",
+      "collocations": "easy to overlook / overlook a cost"
+    },
+    {
+      "word": "benchmark",
+      "pos": "v.",
+      "meaning": "(다른 회사와) 비교해 기준으로 삼다",
+      "example": "Please benchmark our 2027 salary increase against nearby factories.",
+      "collocations": "benchmark against ~ / a market benchmark"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Could you take the lead on ~?",
+      "meaning": "~ 건을 맡아서 진행해 주시겠어요? (담당자 지정)",
+      "skeleton": "내 문장: Please take charge of this and finish by Friday.",
+      "email": "Could you take the lead on the password change and finish it by Dec 11 (Fri)?",
+      "spoken": "Can you take the lead on this one?"
+    },
+    {
+      "pattern": "Let me know if I've missed anything.",
+      "meaning": "빠진 게 있으면 알려 주세요 (내가 만든 자료 검토 요청)",
+      "skeleton": "내 문장: Please check if the calculation is correct and if any cost is missing.",
+      "email": "Please check my calculation, and let me know if I've missed anything, such as the minimum wage effect.",
+      "spoken": "Take a look and tell me if I missed anything."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/6~12/7 보낸 메일(보일러 펌프 추가 질문, 비밀번호 변경 지시, 임금평가 예산 검토 요청, 계약 현황 갱신 지시)과 받은 메일(공무 회신)에서 고름."
+}

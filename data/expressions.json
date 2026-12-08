@@ -2778,5 +2778,105 @@
     "learned": "2026-12-07",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "deteriorate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "나빠지다, 성능이 떨어지다",
+    "topic": "총무·시설",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "recurring",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "반복해서 생기는",
+    "topic": "총무·시설",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "cost-effective",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "비용 대비 효과적인",
+    "topic": "구매·품의",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "deactivate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(계정을) 비활성화하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "leaver",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "퇴사자",
+    "topic": "인사·노무",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "exempt",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(대상에서) 제외된, 면제된",
+    "topic": "인사·노무",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "overlook",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(실수로) 빠뜨리다, 놓치다",
+    "topic": "본사 보고",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "benchmark",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(다른 회사와) 비교해 기준으로 삼다",
+    "topic": "인사·노무",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Could you take the lead on ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~ 건을 맡아서 진행해 주시겠어요?",
+    "topic": "회의·대화",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Let me know if I've missed anything.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "빠진 게 있으면 알려 주세요",
+    "topic": "본사 보고",
+    "learned": "2026-12-08",
+    "wrong": false,
+    "first_used": null
   }
 ]
