@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-09",
+  "weekday": "수",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "observe",
+        "answer": "(점검·시험에서) 발견하다, 확인하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "dedicated",
+        "answer": "전담의",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Please update me as soon as ~.",
+        "answer": "~되는 대로 바로 알려 주세요 (답을 기다리는 일이 있을 때)",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "contradict",
+      "pos": "v.",
+      "meaning": "(앞서 한 말과) 모순되다, 앞뒤가 안 맞다",
+      "example": "Your second reply seems to contradict your first email about production.",
+      "collocations": "contradict each other / a clear contradiction"
+    },
+    {
+      "word": "flat fee",
+      "pos": "n.",
+      "meaning": "정액 요금(건당 고정 금액)",
+      "example": "Is the extra charge a flat fee, or is it charged per day?",
+      "collocations": "a flat fee / charge a flat rate"
+    },
+    {
+      "word": "misleading",
+      "pos": "adj.",
+      "meaning": "오해를 살 수 있는",
+      "example": "The dash before the number is misleading because it looks like a minus.",
+      "collocations": "misleading wording / could be misleading"
+    },
+    {
+      "word": "awkward",
+      "pos": "adj.",
+      "meaning": "(표현이) 어색한",
+      "example": "If any Vietnamese wording sounds awkward, please let me know.",
+      "collocations": "sound awkward / awkward wording"
+    },
+    {
+      "word": "spike",
+      "pos": "n.",
+      "meaning": "(수량·비용의) 급증",
+      "example": "What caused the spike in the sticker order?",
+      "collocations": "a sudden spike / a spike in costs"
+    },
+    {
+      "word": "actual",
+      "pos": "adj.",
+      "meaning": "실제의",
+      "example": "Please enter the actual return date, not the expected one.",
+      "collocations": "the actual date / actual cost"
+    },
+    {
+      "word": "sign-off",
+      "pos": "n.",
+      "meaning": "(윗선의) 최종 승인",
+      "example": "We got my director's sign-off on the new waste collection contract.",
+      "collocations": "get sign-off / final sign-off"
+    },
+    {
+      "word": "thorough",
+      "pos": "adj.",
+      "meaning": "꼼꼼한, 빠짐없는",
+      "example": "Thank you for the thorough check of the camera recorder.",
+      "collocations": "a thorough check / a thorough review"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Just to confirm, ~?",
+      "meaning": "확인차 여쭙니다, ~인가요? (앞뒤 말이 달라 사실을 한 번 더 확인할 때)",
+      "skeleton": "내 문장: Please confirm one more point. Has production actually stopped because of the low water level so far?",
+      "email": "Just to confirm, has production actually stopped because of the low water level?",
+      "spoken": "Just to confirm, did production stop or not?"
+    },
+    {
+      "pattern": "We will not be moving forward with ~ this time.",
+      "meaning": "이번에는 ~를 진행하지 않겠습니다 (업체·보험사에 정중하게 거절을 알릴 때)",
+      "skeleton": "내 문장: Please briefly tell the insurers that we will not go ahead this time.",
+      "email": "Please let the insurers know that we will not be moving forward with the cargo insurance this time.",
+      "spoken": "We're not going ahead with it this time."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(설비 교체 확인, 보험 미진행 안내, 운송 요금 조건 확인, 안내문 문구 수정)과 받은 메일(설비 담당 회신)에서 고름."
+}

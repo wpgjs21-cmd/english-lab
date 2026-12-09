@@ -2878,5 +2878,105 @@
     "learned": "2026-12-08",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "contradict",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(앞서 한 말과) 모순되다, 앞뒤가 안 맞다",
+    "topic": "총무·시설",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "flat fee",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "정액 요금(건당 고정 금액)",
+    "topic": "수출입·통관",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "misleading",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "오해를 살 수 있는",
+    "topic": "인사·노무",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "awkward",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(표현이) 어색한",
+    "topic": "회의·대화",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "spike",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(수량·비용의) 급증",
+    "topic": "구매·품의",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "actual",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "실제의",
+    "topic": "인사·노무",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "sign-off",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(윗선의) 최종 승인",
+    "topic": "본사 보고",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "thorough",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "꼼꼼한, 빠짐없는",
+    "topic": "총무·시설",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Just to confirm, ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "확인차 여쭙니다, ~인가요?",
+    "topic": "총무·시설",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "We will not be moving forward with ~ this time.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "이번에는 ~를 진행하지 않겠습니다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-09",
+    "wrong": false,
+    "first_used": null
   }
 ]
