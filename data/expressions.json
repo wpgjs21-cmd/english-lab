@@ -2978,5 +2978,105 @@
     "learned": "2026-12-09",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "redundant",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "더 이상 필요 없는, 중복된",
+    "topic": "총무·시설",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "pinpoint",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(원인을) 정확히 짚어내다",
+    "topic": "총무·시설",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "migrate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(자료를 새 파일·시스템으로) 옮기다",
+    "topic": "총무·시설",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "weighting",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(항목별) 배점, 비중",
+    "topic": "인사·노무",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "deduction",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "감점, 공제",
+    "topic": "인사·노무",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "replicate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(문제·결과를) 재현하다",
+    "topic": "구매·품의",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "phase out",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "단계적으로 없애다, 그만 쓰다",
+    "topic": "총무·시설",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "on-site",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "현장의, 현장에서 하는",
+    "topic": "구매·품의",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "What exactly do you mean by ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "정확히 ~가 무슨 뜻인가요?",
+    "topic": "구매·품의",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I'm open to suggestions on ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~에 대해 더 좋은 의견 있으면 주세요",
+    "topic": "인사·노무",
+    "learned": "2026-12-10",
+    "wrong": false,
+    "first_used": null
   }
 ]
