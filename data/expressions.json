@@ -3078,5 +3078,105 @@
     "learned": "2026-12-10",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "leftover",
+    "kind": "단어",
+    "pos": "adj./n.",
+    "meaning": "(쓰고) 남은, 남은 것",
+    "topic": "수출입·통관",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "distinguish",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "구분하다",
+    "topic": "회의·대화",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "populate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(표·칸을) 채우다",
+    "topic": "인사·노무",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "overwrite",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "덮어쓰다",
+    "topic": "인사·노무",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "threshold",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "기준선, 한계치",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "synchronize",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(시각·자료를) 맞추다, 동기화하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "timestamp",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(영상·파일의) 시각 표시",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "default",
+    "kind": "단어",
+    "pos": "n./adj.",
+    "meaning": "기본값, 기본 설정",
+    "topic": "수출입·통관",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Just flag it if ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~하면 그때만 알려 주세요",
+    "topic": "총무·시설",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "To correct my earlier email, ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "앞서 보낸 메일 내용을 바로잡자면 ~",
+    "topic": "구매·품의",
+    "learned": "2026-12-11",
+    "wrong": false,
+    "first_used": null
   }
 ]

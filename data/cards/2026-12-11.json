@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-11",
+  "weekday": "금",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "clarify",
+        "answer": "명확히 하다, 분명히 설명하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "ensure",
+        "answer": "반드시 ~하도록 하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "historical",
+        "answer": "과거의, 이전 기간의",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "leftover",
+      "pos": "adj./n.",
+      "meaning": "(쓰고) 남은, 남은 것",
+      "example": "STOCK means leftover fabric after production is finished.",
+      "collocations": "leftover fabric / leftover stock"
+    },
+    {
+      "word": "distinguish",
+      "pos": "v.",
+      "meaning": "구분하다",
+      "example": "My director wants to distinguish production fabric from leftover fabric.",
+      "collocations": "distinguish A from B / distinguish between"
+    },
+    {
+      "word": "populate",
+      "pos": "v.",
+      "meaning": "(표·칸을) 채우다",
+      "example": "Please populate the blank ID cells by Dec 17.",
+      "collocations": "populate the sheet / auto-populate"
+    },
+    {
+      "word": "overwrite",
+      "pos": "v.",
+      "meaning": "덮어쓰다",
+      "example": "Please do not overwrite the rows of resigned workers.",
+      "collocations": "overwrite the file / overwrite old data"
+    },
+    {
+      "word": "threshold",
+      "pos": "n.",
+      "meaning": "기준선, 한계치",
+      "example": "Please tell me if the CCTV retention falls below the threshold.",
+      "collocations": "fall below the threshold / set a threshold"
+    },
+    {
+      "word": "synchronize",
+      "pos": "v.",
+      "meaning": "(시각·자료를) 맞추다, 동기화하다",
+      "example": "Please synchronize the time on all cameras with the NVR.",
+      "collocations": "synchronize the time / keep in sync"
+    },
+    {
+      "word": "timestamp",
+      "pos": "n.",
+      "meaning": "(영상·파일의) 시각 표시",
+      "example": "The timestamp on the main gate camera shows 2000-02-10.",
+      "collocations": "check the timestamp / a wrong timestamp"
+    },
+    {
+      "word": "default",
+      "pos": "n./adj.",
+      "meaning": "기본값, 기본 설정",
+      "example": "Let's set PROD as the default status for all new fabric.",
+      "collocations": "by default / a default setting"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Just flag it if ~.",
+      "meaning": "~하면 그때만 알려 주세요",
+      "skeleton": "내 문장: For the retention, there is no need for an update every 2 weeks. Please let me know only when it drops below the target.",
+      "email": "No need for updates every 2 weeks. Just flag it if the retention drops below 100 days.",
+      "spoken": "Just flag it if anything changes."
+    },
+    {
+      "pattern": "To correct my earlier email, ~",
+      "meaning": "앞서 보낸 메일 내용을 바로잡자면 ~",
+      "skeleton": "내 문장: My earlier note that they do not need to run at night was wrong.",
+      "email": "To correct my earlier email, the feed pumps do need to run 24 hours.",
+      "spoken": "Sorry, let me correct what I said earlier."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/10 sent emails: boiler pump question, fabric status note, HR master sheet request, CCTV settings reply."
+}
