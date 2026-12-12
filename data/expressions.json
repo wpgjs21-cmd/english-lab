@@ -3178,5 +3178,105 @@
     "learned": "2026-12-11",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "reference",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(수식·셀이) 참조하다",
+    "topic": "구매·품의",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "range",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(합계·수식의) 범위",
+    "topic": "구매·품의",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "reflect",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "반영하다",
+    "topic": "본사 보고",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "one-off",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "일회성의, 한 번만 내는",
+    "topic": "수출입·통관",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "classify",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "분류하다, (어느 쪽으로) 나누다",
+    "topic": "본사 보고",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "disclose",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(숨기지 않고) 밝히다, 공개하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "run-through",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(발표 전) 예행 연습, 리허설",
+    "topic": "총무·시설",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "formatting",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "서식(글꼴·칸 모양)",
+    "topic": "인사·노무",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Good catch, you're right that ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "잘 짚었어요, ~라는 말이 맞습니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "It's not our place to ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "그건 우리가 ~할 일이 아닙니다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-12",
+    "wrong": false,
+    "first_used": null
   }
 ]

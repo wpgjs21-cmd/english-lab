@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-12",
+  "weekday": "토",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "observe",
+        "answer": "(점검·시험에서) 발견하다, 확인하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "dedicated",
+        "answer": "전담의",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Please update me as soon as ~",
+        "answer": "결과가 나오면 기다리지 말고 곧바로 알려 달라고 할 때",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "reference",
+      "pos": "v.",
+      "meaning": "(수식·셀이) 참조하다",
+      "example": "The union fee cell has referenced the wrong row since July.",
+      "collocations": "reference a cell / reference the wrong sheet"
+    },
+    {
+      "word": "range",
+      "pos": "n.",
+      "meaning": "(합계·수식의) 범위",
+      "example": "The TOTAL range stops at row 766, so please extend it to the last row.",
+      "collocations": "the SUM range / extend the range"
+    },
+    {
+      "word": "reflect",
+      "pos": "v.",
+      "meaning": "반영하다",
+      "example": "Please reflect the two approved debits in the November file.",
+      "collocations": "reflect the change / be reflected in"
+    },
+    {
+      "word": "one-off",
+      "pos": "adj.",
+      "meaning": "일회성의, 한 번만 내는",
+      "example": "Is the extra trucking fee a one-off charge or a daily charge?",
+      "collocations": "a one-off charge / a one-off payment"
+    },
+    {
+      "word": "classify",
+      "pos": "v.",
+      "meaning": "분류하다, (어느 쪽으로) 나누다",
+      "example": "How do you classify each sample as SALE or FAC?",
+      "collocations": "classify A as B / be classified as"
+    },
+    {
+      "word": "disclose",
+      "pos": "v.",
+      "meaning": "(숨기지 않고) 밝히다, 공개하다",
+      "example": "Please disclose the missing MSDS to the auditor.",
+      "collocations": "disclose to the auditor / fully disclose"
+    },
+    {
+      "word": "run-through",
+      "pos": "n.",
+      "meaning": "(발표 전) 예행 연습, 리허설",
+      "example": "Please do a quick run-through of the slides and sound before 14:40.",
+      "collocations": "do a run-through / a quick run-through"
+    },
+    {
+      "word": "formatting",
+      "pos": "n.",
+      "meaning": "서식(글꼴·칸 모양)",
+      "example": "Please keep the original formatting when you add new rows.",
+      "collocations": "keep the formatting / formatting issues"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Good catch, you're right that ~",
+      "meaning": "잘 짚었어요, ~라는 말이 맞습니다",
+      "skeleton": "내 문장: Yes, you are right. My last email was wrong on this point.",
+      "email": "Good catch, you're right that the Resign Date is the day after the last working day.",
+      "spoken": "Good catch, thanks. You're right."
+    },
+    {
+      "pattern": "It's not our place to ~",
+      "meaning": "그건 우리가 ~할 일이 아닙니다",
+      "skeleton": "내 문장: Please do not add the CAS number to the MSDS. It is the supplier's document.",
+      "email": "It's not our place to add the CAS number to the supplier's MSDS.",
+      "spoken": "That's not our call to make."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/11 보낸 메일(인사 자료 정정, 비용 리포트 수정, 운송 견적, 화학물질 서류, 발표 준비)에서 고름."
+}
