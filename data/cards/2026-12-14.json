@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-14",
+  "weekday": "월",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "feasible",
+        "answer": "실행 가능한",
+        "flag": "보완"
+      },
+      {
+        "prompt": "negotiate",
+        "answer": "(가격·조건을) 협상하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "outstanding",
+        "answer": "아직 처리·제출되지 않은",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "like-for-like",
+      "pos": "adj.",
+      "meaning": "같은 조건의, 그대로 비교할 수 있는",
+      "example": "Please put both trucking quotes in a like-for-like table.",
+      "collocations": "a like-for-like comparison / compare like-for-like"
+    },
+    {
+      "word": "refresher",
+      "pos": "n.",
+      "meaning": "보수 교육, 재교육",
+      "example": "The Group 1 refresher must be at least 8 hours by law.",
+      "collocations": "refresher training / a refresher course"
+    },
+    {
+      "word": "lapse",
+      "pos": "v.",
+      "meaning": "(자격·인증이) 만료되다, 끊기다",
+      "example": "Two safety certificates lapsed on Nov 8.",
+      "collocations": "let a certificate lapse / be allowed to lapse"
+    },
+    {
+      "word": "accommodate",
+      "pos": "v.",
+      "meaning": "(요청·일정을) 맞춰 주다",
+      "example": "Can the trainer accommodate a 15:30 start on Thursday?",
+      "collocations": "accommodate a request / accommodate the schedule"
+    },
+    {
+      "word": "validity",
+      "pos": "n.",
+      "meaning": "유효 기간",
+      "example": "Please ask how long the validity of the quotation is.",
+      "collocations": "the validity period / a 30-day validity"
+    },
+    {
+      "word": "mix-up",
+      "pos": "n.",
+      "meaning": "착오, 혼동",
+      "example": "Sorry for the mix-up. All three trainees are managers.",
+      "collocations": "sorry for the mix-up / a mix-up over the dates"
+    },
+    {
+      "word": "after-hours",
+      "pos": "adj.",
+      "meaning": "근무시간 외의",
+      "example": "An after-hours training needs an overtime request.",
+      "collocations": "after-hours work / after-hours training"
+    },
+    {
+      "word": "settle",
+      "pos": "v.",
+      "meaning": "정산하다, (지급을) 마치다",
+      "example": "The December leavers will be settled on Dec 15.",
+      "collocations": "settle a payment / the settled date"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "In that case, let's ~",
+      "meaning": "그렇다면 ~합시다",
+      "skeleton": "내 문장: Sorry, I misunderstood. They are all managers, so we don't need OT hours. Let's hold the training during working hours on Thursday.",
+      "email": "All 3 are managers, so no OT is needed. In that case, let's hold the training on Thu, Dec 17, 15:30 to 16:30.",
+      "spoken": "In that case, let's just do it on Thursday."
+    },
+    {
+      "pattern": "Once you confirm ~, I'll ~ accordingly.",
+      "meaning": "~를 확인해 주시면 그에 맞춰 ~하겠습니다",
+      "skeleton": "내 문장: Please let me know which days work, and I will arrange the overtime request accordingly.",
+      "email": "Once you confirm which days work, I'll arrange the overtime request accordingly.",
+      "spoken": "Tell me the day, and I'll sort out the OT."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/12 보낸 메일(운송 견적 비교, 교육 일정 조율, 급여 파일 요청)에서 고름."
+}
