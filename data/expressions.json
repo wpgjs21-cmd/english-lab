@@ -3378,5 +3378,105 @@
     "learned": "2026-12-14",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "tiered",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "구간별의(물량에 따라 단가가 다른)",
+    "topic": "구매·품의",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "rate card",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "요금표, 단가표",
+    "topic": "구매·품의",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "volume",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "물량, 작업량",
+    "topic": "수출입·통관",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "absorb",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(비용을) 떠안다, 흡수하다",
+    "topic": "구매·품의",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "disproportionate",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(다른 것에 비해) 지나치게 큰",
+    "topic": "본사 보고",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "discontinue",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(쓰던 것을) 중단하다, 그만 쓰다",
+    "topic": "회의·대화",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "backfill",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(빠진 지난 자료를) 채워 넣다",
+    "topic": "총무·시설",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "cutoff",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "마감 시각, 기준 시점",
+    "topic": "총무·시설",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Before we agree to ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~에 동의하기 전에",
+    "topic": "구매·품의",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "~ has asked us to ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~가 ~해 달라고 하셨습니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-15",
+    "wrong": false,
+    "first_used": null
   }
 ]
