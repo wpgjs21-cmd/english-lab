@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-16",
+  "weekday": "수",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "If ~, we could ~ first.",
+        "answer": "~하면 우선 ~부터 해 볼 수 있습니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "clarify",
+        "answer": "명확히 하다, 분명히 설명하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "ensure",
+        "answer": "반드시 ~하도록 하다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "preserve",
+      "pos": "v.",
+      "meaning": "(기록·증거를) 그대로 보존하다",
+      "example": "Please preserve the firewall and server logs before you change anything.",
+      "collocations": "preserve the logs / preserve evidence"
+    },
+    {
+      "word": "outbound",
+      "pos": "adj.",
+      "meaning": "밖으로 나가는(외부로 보내는)",
+      "example": "Please check the outbound traffic from the HR server from Dec 1 to Dec 14.",
+      "collocations": "outbound traffic / an outbound shipment"
+    },
+    {
+      "word": "breach",
+      "pos": "n.",
+      "meaning": "(정보) 유출, (규정·계약) 위반",
+      "example": "We need to confirm there was no data breach before we close this case.",
+      "collocations": "a data breach / a breach of contract"
+    },
+    {
+      "word": "isolate",
+      "pos": "v.",
+      "meaning": "(네트워크에서) 분리하다, 따로 떼어 두다",
+      "example": "Please isolate the server from the network until the check is done.",
+      "collocations": "isolate the server / isolate the problem"
+    },
+    {
+      "word": "wipe",
+      "pos": "v.",
+      "meaning": "(데이터를) 지우다, 초기화하다",
+      "example": "Please do not wipe the server until we finish checking.",
+      "collocations": "wipe the server / wipe the data"
+    },
+    {
+      "word": "hard copy",
+      "pos": "n.",
+      "meaning": "종이 원본, 출력본",
+      "example": "Please keep the signed hard copies in the Compliance team.",
+      "collocations": "a signed hard copy / hard copy and soft copy"
+    },
+    {
+      "word": "timeline",
+      "pos": "n.",
+      "meaning": "(여러 단계의) 일정표",
+      "example": "Here is the final timeline for the 2027 evaluation and wage increase.",
+      "collocations": "a tight timeline / the project timeline"
+    },
+    {
+      "word": "tick",
+      "pos": "v.",
+      "meaning": "(칸에) 체크 표시하다",
+      "example": "Please make sure the consent box is ticked on every form.",
+      "collocations": "tick the box / tick all that apply"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Our first priority is to ~",
+      "meaning": "가장 먼저 할 일은 ~입니다 (여러 일 중 먼저 할 것을 정해 줄 때)",
+      "skeleton": "내 문장: Thank you for the quick action and report. First, we need to check if any data went out.",
+      "email": "Thank you for the quick report. Our first priority is to confirm that no data went out.",
+      "spoken": "Our first priority is to check the logs."
+    },
+    {
+      "pattern": "Please leave ~ as it is until ~",
+      "meaning": "~까지 ~를 손대지 말고 그대로 두세요 (확인 전에 바꾸거나 지우지 못하게 할 때)",
+      "skeleton": "내 문장: Please do not reset or reinstall the server until we finish checking.",
+      "email": "Please leave the server as it is until we finish checking.",
+      "spoken": "Just leave it as it is for now."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(서버 보안 점검 지시, 보안 서약서 서명 요청, 평가·인상 일정, 수당 기준 확정)에서 고름."
+}

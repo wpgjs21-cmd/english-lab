@@ -3478,5 +3478,105 @@
     "learned": "2026-12-15",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "preserve",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(기록·증거를) 그대로 보존하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "outbound",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "밖으로 나가는(외부로 보내는)",
+    "topic": "총무·시설",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "breach",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(정보) 유출, (규정·계약) 위반",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "isolate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(네트워크에서) 분리하다, 따로 떼어 두다",
+    "topic": "총무·시설",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "wipe",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(데이터를) 지우다, 초기화하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "hard copy",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "종이 원본, 출력본",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "timeline",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(여러 단계의) 일정표",
+    "topic": "인사·노무",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "tick",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(칸에) 체크 표시하다",
+    "topic": "인사·노무",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Our first priority is to ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "가장 먼저 할 일은 ~입니다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please leave ~ as it is until ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~까지 ~를 손대지 말고 그대로 두세요",
+    "topic": "총무·시설",
+    "learned": "2026-12-16",
+    "wrong": false,
+    "first_used": null
   }
 ]
