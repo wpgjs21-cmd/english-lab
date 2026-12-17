@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-17",
+  "weekday": "목",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Rather than ~ing, please ~.",
+        "answer": "~하지 말고 ~해 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "This represents an increase of ~% compared with ~.",
+        "answer": "~ 대비 ~% 인상(증감)입니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "I'd like to understand why ~ before ~.",
+        "answer": "~ 전에 왜 ~인지 알고 싶습니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "compromised",
+      "pos": "adj.",
+      "meaning": "(보안이) 뚫린, 노출된",
+      "example": "The DB password may be compromised, so please change it today.",
+      "collocations": "a compromised account / be compromised"
+    },
+    {
+      "word": "supervise",
+      "pos": "v.",
+      "meaning": "옆에서 지켜보며 관리하다",
+      "example": "Please supervise the remote session while the vendor is connected.",
+      "collocations": "supervise the work / under supervision"
+    },
+    {
+      "word": "unresolved",
+      "pos": "adj.",
+      "meaning": "아직 해결되지 않은",
+      "example": "The HSE report shows four items are still unresolved.",
+      "collocations": "unresolved issues / remain unresolved"
+    },
+    {
+      "word": "dispatch",
+      "pos": "v.",
+      "meaning": "발송하다, 내보내다",
+      "example": "Please do not dispatch any courier before head office approves it.",
+      "collocations": "dispatch a shipment / dispatch date"
+    },
+    {
+      "word": "on hold",
+      "pos": "phr.",
+      "meaning": "보류 중인",
+      "example": "The server upgrade is on hold until my director decides.",
+      "collocations": "put ~ on hold / keep ~ on hold"
+    },
+    {
+      "word": "justification",
+      "pos": "n.",
+      "meaning": "(필요한) 사유, 근거",
+      "example": "Please add a short justification for each courier request.",
+      "collocations": "a clear justification / business justification"
+    },
+    {
+      "word": "merge",
+      "pos": "v.",
+      "meaning": "(둘을 하나로) 합치다",
+      "example": "The new form merges the 3-day feedback and the skill test.",
+      "collocations": "merge two forms / merge the files"
+    },
+    {
+      "word": "vulnerability",
+      "pos": "n.",
+      "meaning": "(보안) 취약점",
+      "example": "The old server has a known vulnerability, so we need to upgrade it.",
+      "collocations": "a security vulnerability / fix a vulnerability"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "I'm still waiting for ~, which was due on ~",
+      "meaning": "아직 ~를 기다리고 있습니다(기한은 ~였습니다)",
+      "skeleton": "내 문장: I have not received the 2 vendor quotations for the fire pump yet. They were due on Dec 10 (Thu).",
+      "email": "I'm still waiting for the 2 vendor quotations, which were due on Dec 10.",
+      "spoken": "I'm still waiting for the quote."
+    },
+    {
+      "pattern": "To be on the safe side, ~",
+      "meaning": "만약을 위해(안전하게) ~",
+      "skeleton": "내 문장: Commands were run on the server on Dec 13 and 14, so we must treat them as exposed.",
+      "email": "To be on the safe side, please change the DB password today.",
+      "spoken": "Just to be safe, let's change it."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(설비 견적 독촉, 서버 보안 조치 지시, 쿠리어 사전 승인 공지, 신규 직원 교육 양식)에서 고름."
+}

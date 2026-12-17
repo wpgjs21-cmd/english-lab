@@ -3578,5 +3578,105 @@
     "learned": "2026-12-16",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "compromised",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(보안이) 뚫린, 노출된",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "supervise",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "옆에서 지켜보며 관리하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "unresolved",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "아직 해결되지 않은",
+    "topic": "총무·시설",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "dispatch",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "발송하다, 내보내다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "on hold",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "보류 중인",
+    "topic": "본사 보고",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "justification",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(필요한) 사유, 근거",
+    "topic": "구매·품의",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "merge",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(둘을 하나로) 합치다",
+    "topic": "인사·노무",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "vulnerability",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(보안) 취약점",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I'm still waiting for ~, which was due on ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "아직 ~를 기다리고 있습니다(기한은 ~였습니다)",
+    "topic": "총무·시설",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "To be on the safe side, ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "만약을 위해(안전하게) ~",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-17",
+    "wrong": false,
+    "first_used": null
   }
 ]
