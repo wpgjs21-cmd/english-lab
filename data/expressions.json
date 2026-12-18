@@ -3678,5 +3678,105 @@
     "learned": "2026-12-17",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "metric",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(성과를 재는) 지표",
+    "topic": "인사·노무",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "baseline",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(비교의 출발점이 되는) 기준치",
+    "topic": "인사·노무",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "on record",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "기록으로 남아 있는",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "traceable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(근거 자료까지) 추적할 수 있는",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "in bulk",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "한꺼번에, 대량으로",
+    "topic": "총무·시설",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "in line with",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "~에 맞춰, ~와 같은 비율로",
+    "topic": "인사·노무",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "conflicting",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "서로 엇갈리는, 상반되는",
+    "topic": "총무·시설",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "expire",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(기간이) 만료되다",
+    "topic": "총무·시설",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Before we make a final call, ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "최종 결정 전에 ~",
+    "topic": "인사·노무",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "In the meantime, please ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "그동안은 ~해 주세요",
+    "topic": "인사·노무",
+    "learned": "2026-12-18",
+    "wrong": false,
+    "first_used": null
   }
 ]

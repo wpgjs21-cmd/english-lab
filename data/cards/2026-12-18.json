@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-18",
+  "weekday": "금",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "receipt",
+        "answer": "수령, 받음",
+        "flag": "보완"
+      },
+      {
+        "prompt": "historical",
+        "answer": "과거의, 이전 기간의",
+        "flag": "보완"
+      },
+      {
+        "prompt": "I didn't mean ~. What I need is ~.",
+        "answer": "~하라는 뜻은 아니었습니다. 제가 필요한 건 ~입니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "metric",
+      "pos": "n.",
+      "meaning": "(성과를 재는) 지표",
+      "example": "A good KPI needs a metric that can get better.",
+      "collocations": "a key metric / track a metric"
+    },
+    {
+      "word": "baseline",
+      "pos": "n.",
+      "meaning": "(비교의 출발점이 되는) 기준치",
+      "example": "The 2026 actual is the baseline for the 2027 target.",
+      "collocations": "set a baseline / baseline data"
+    },
+    {
+      "word": "on record",
+      "pos": "phr.",
+      "meaning": "기록으로 남아 있는",
+      "example": "Samples that were not declared are not on record, so we cannot count them.",
+      "collocations": "keep ~ on record / no case on record"
+    },
+    {
+      "word": "traceable",
+      "pos": "adj.",
+      "meaning": "(근거 자료까지) 추적할 수 있는",
+      "example": "Each KPI number must be traceable to a record we cannot edit.",
+      "collocations": "fully traceable / traceable to ~"
+    },
+    {
+      "word": "in bulk",
+      "pos": "phr.",
+      "meaning": "한꺼번에, 대량으로",
+      "example": "Many rows were changed to stock in bulk on Dec 12 morning.",
+      "collocations": "update in bulk / buy in bulk"
+    },
+    {
+      "word": "in line with",
+      "pos": "phr.",
+      "meaning": "~에 맞춰, ~와 같은 비율로",
+      "example": "Will they raise the allowance in line with the new minimum wage?",
+      "collocations": "in line with the policy / be in line with"
+    },
+    {
+      "word": "conflicting",
+      "pos": "adj.",
+      "meaning": "서로 엇갈리는, 상반되는",
+      "example": "Two vendors gave conflicting causes for the fire pump problem.",
+      "collocations": "conflicting information / conflicting reports"
+    },
+    {
+      "word": "expire",
+      "pos": "v.",
+      "meaning": "(기간이) 만료되다",
+      "example": "The firewall subscription expires next July, but the virus database is old.",
+      "collocations": "expire on ~ / expiry date"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Before we make a final call, ~",
+      "meaning": "최종 결정 전에 ~",
+      "skeleton": "내 문장: Before we decide, I would like to check how other factories handle this.",
+      "email": "Before we make a final call, I'd like to see how other factories handle this.",
+      "spoken": "Let's check first before we make a final call."
+    },
+    {
+      "pattern": "In the meantime, please ~",
+      "meaning": "그동안은 ~해 주세요",
+      "skeleton": "내 문장: I will report the result to my director and let you know the decision. Until then, the HR team can leave this item open in the wage policy.",
+      "email": "I will let you know after I report to my director. In the meantime, please leave this item open in the wage policy.",
+      "spoken": "In the meantime, just leave it open."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(사무직 KPI 재설정, 소방대장 수당 확인, 소방펌프 업체 연락, 서버 라이선스 확인, QR 검사 대기 확인)에서 고름."
+}
