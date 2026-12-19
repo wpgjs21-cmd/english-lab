@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "weekday": "토",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Below are the options for ~. Please let me know which one works for you by ~.",
+        "answer": "~ 선택지는 아래와 같습니다. ~까지 어느 것이 좋은지 알려 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Is there any way (that) ~ can ~?",
+        "answer": "혹시 ~가 ~할 방법이 있을까요?",
+        "flag": "보완"
+      },
+      {
+        "prompt": "accurate",
+        "answer": "(자료·숫자가) 정확한",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "compile",
+      "pos": "v.",
+      "meaning": "(자료를) 취합하다, 모아 정리하다",
+      "example": "On Monday, please compile the styles whose last PO shipped last week.",
+      "collocations": "compile a list / compile data"
+    },
+    {
+      "word": "precedent",
+      "pos": "n.",
+      "meaning": "선례, 전례",
+      "example": "Is there any precedent for paying the baby allowance with 0 working hours?",
+      "collocations": "set a precedent / there is no precedent"
+    },
+    {
+      "word": "clause",
+      "pos": "n.",
+      "meaning": "(규정·계약의) 조항",
+      "example": "Please draft a new clause for the wage and benefit regulation.",
+      "collocations": "add a clause / under clause 5"
+    },
+    {
+      "word": "mitigate",
+      "pos": "v.",
+      "meaning": "(위험·불이익을) 줄이다, 완화하다",
+      "example": "What can we do now to mitigate the penalty before we submit the report?",
+      "collocations": "mitigate the risk / mitigating measures"
+    },
+    {
+      "word": "exposure",
+      "pos": "n.",
+      "meaning": "(벌금·손실 위험에) 노출된 정도",
+      "example": "Please tell me our legal exposure if we report this accident.",
+      "collocations": "legal exposure / reduce exposure"
+    },
+    {
+      "word": "reversed",
+      "pos": "adj.",
+      "meaning": "뒤바뀐, 거꾸로 된",
+      "example": "In the December file, the two day counts are reversed.",
+      "collocations": "be reversed / in reversed order"
+    },
+    {
+      "word": "reach out to",
+      "pos": "phr.",
+      "meaning": "(~에게) 연락하다",
+      "example": "Please check with me before you reach out to the forwarder.",
+      "collocations": "reach out to the supplier / feel free to reach out"
+    },
+    {
+      "word": "sharply",
+      "pos": "adv.",
+      "meaning": "크게, 급격히",
+      "example": "Please mark the styles whose CMP goes up sharply from 2026.",
+      "collocations": "rise sharply / drop sharply"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Please check with me before you ~",
+      "meaning": "먼저 저와 확인한 뒤 ~해 주세요",
+      "skeleton": "내 문장: Please let me know before you ask the forwarder.",
+      "email": "Please check with me before you contact the forwarder about the rope.",
+      "spoken": "Check with me first before you call them."
+    },
+    {
+      "pattern": "What matters here is ~, not ~.",
+      "meaning": "여기서 중요한 건 ~이지, ~가 아닙니다",
+      "skeleton": "내 문장: The rule is not about unpermitted absence. It is about 0 working hours in the month.",
+      "email": "What matters here is 0 working hours in the month, not the unpermitted absence.",
+      "spoken": "It's about the hours, not the absence."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(과선적 정산 주간 제출, 육아수당 규칙, 산재 신고 전 확인, 단기 급여 일수 확인, 컨테이너 로프 확인, CM 계획 점검)에서 고름."
+}

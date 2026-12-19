@@ -3778,5 +3778,105 @@
     "learned": "2026-12-18",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "compile",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(자료를) 취합하다, 모아 정리하다",
+    "topic": "본사 보고",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "precedent",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "선례, 전례",
+    "topic": "인사·노무",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "clause",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(규정·계약의) 조항",
+    "topic": "인사·노무",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "mitigate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(위험·불이익을) 줄이다, 완화하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "exposure",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(벌금·손실 위험에) 노출된 정도",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "reversed",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "뒤바뀐, 거꾸로 된",
+    "topic": "인사·노무",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "reach out to",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "(~에게) 연락하다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "sharply",
+    "kind": "단어",
+    "pos": "adv.",
+    "meaning": "크게, 급격히",
+    "topic": "본사 보고",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Please check with me before you ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "먼저 저와 확인한 뒤 ~해 주세요",
+    "topic": "수출입·통관",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "What matters here is ~, not ~.",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "여기서 중요한 건 ~이지, ~가 아닙니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-19",
+    "wrong": false,
+    "first_used": null
   }
 ]
