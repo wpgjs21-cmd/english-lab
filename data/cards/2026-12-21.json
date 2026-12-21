@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-21",
+  "weekday": "월",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "observe",
+        "answer": "(점검·시험에서) 발견하다, 확인하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "dedicated",
+        "answer": "(한 가지 일만 맡는) 전담의",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Please update us as soon as ~",
+        "answer": "~되는 대로 바로 알려 주세요",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "outcome",
+      "pos": "n.",
+      "meaning": "결과, 성과",
+      "example": "A KPI should measure an outcome, not an activity.",
+      "collocations": "measurable outcome / the outcome of"
+    },
+    {
+      "word": "measurable",
+      "pos": "adj.",
+      "meaning": "(숫자로) 측정할 수 있는",
+      "example": "Please choose a measurable target for KPI 2.",
+      "collocations": "measurable goal / clearly measurable"
+    },
+    {
+      "word": "attributable to",
+      "pos": "adj.",
+      "meaning": "~ 탓인, ~ 때문에 생긴",
+      "example": "Delays attributable to the Shipping team should not count in her score.",
+      "collocations": "directly attributable to / attributable to delays"
+    },
+    {
+      "word": "verifiable",
+      "pos": "adj.",
+      "meaning": "(근거로) 확인·검증할 수 있는",
+      "example": "Each KPI must use verifiable data such as the NVR log.",
+      "collocations": "verifiable data / verifiable record"
+    },
+    {
+      "word": "back up",
+      "pos": "v.",
+      "meaning": "(자료로) 뒷받침하다",
+      "example": "Please back up the 2026 average with a list of cases.",
+      "collocations": "back up a number / backed up by records"
+    },
+    {
+      "word": "sensitive",
+      "pos": "adj.",
+      "meaning": "(개인정보 등이) 민감한",
+      "example": "Please delete sensitive data such as ID card numbers before you send the file.",
+      "collocations": "sensitive data / sensitive information"
+    },
+    {
+      "word": "track record",
+      "pos": "n.",
+      "meaning": "(지난) 실적, 이력",
+      "example": "Please set the 2027 target based on your 2026 track record.",
+      "collocations": "a good track record / track record of"
+    },
+    {
+      "word": "beyond one's control",
+      "pos": "phr.",
+      "meaning": "(본인이) 어찌할 수 없는",
+      "example": "Power outages are beyond your control, so they can be excluded.",
+      "collocations": "beyond our control / circumstances beyond our control"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "should not count toward ~",
+      "meaning": "~에 반영되면(포함되면) 안 됩니다",
+      "skeleton": "내 문장: Delays by another team should not count in her score.",
+      "email": "Delays caused by another team should not count toward her score.",
+      "spoken": "That shouldn't count against her."
+    },
+    {
+      "pattern": "~ doesn't line up with ~",
+      "meaning": "~가 ~와 맞지 않습니다(어긋납니다)",
+      "skeleton": "내 문장: The KPI name and the evidence do not match, so it cannot be used.",
+      "email": "The evidence doesn't line up with the KPI name, so we cannot use it.",
+      "spoken": "That doesn't line up with the name."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "12/19~20 보낸 메일(사무직 KPI 검토 회신, 비자 비용 취합, 자재 재고 조사, 하역 용역 승인)"
+}

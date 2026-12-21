@@ -3878,5 +3878,105 @@
     "learned": "2026-12-19",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "outcome",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "결과, 성과",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "measurable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(숫자로) 측정할 수 있는",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "attributable to",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "~ 탓인, ~ 때문에 생긴",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "verifiable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(근거로) 확인·검증할 수 있는",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "back up",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(자료로) 뒷받침하다",
+    "topic": "본사 보고",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "sensitive",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(개인정보 등이) 민감한",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "track record",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(지난) 실적, 이력",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "beyond one's control",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "(본인이) 어찌할 수 없는",
+    "topic": "총무·시설",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "should not count toward ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~에 반영되면(포함되면) 안 됩니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "~ doesn't line up with ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~가 ~와 맞지 않습니다(어긋납니다)",
+    "topic": "인사·노무",
+    "learned": "2026-12-21",
+    "wrong": false,
+    "first_used": null
   }
 ]
