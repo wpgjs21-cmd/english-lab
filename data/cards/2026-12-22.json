@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-22",
+  "weekday": "화",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "I didn't mean ~. What I need is ~.",
+        "answer": "~하라는 뜻은 아니었습니다. 제가 필요한 건 ~입니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "allowance",
+        "answer": "허용량, 한도",
+        "flag": "보완"
+      },
+      {
+        "prompt": "In case ~, please ~.",
+        "answer": "~할 경우에는 ~해 주세요",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "escalate",
+      "pos": "v.",
+      "meaning": "(해결 안 되는 일을) 윗선에 올리다, 보고하다",
+      "example": "If the supplier still does not reply, please escalate it to me.",
+      "collocations": "escalate to / escalate an issue"
+    },
+    {
+      "word": "turnaround time",
+      "pos": "n.",
+      "meaning": "처리(완료)까지 걸리는 시간",
+      "example": "Please tell the requester the turnaround time on the same day.",
+      "collocations": "a quick turnaround time / turnaround time for quotes"
+    },
+    {
+      "word": "no later than",
+      "pos": "phr.",
+      "meaning": "늦어도 ~까지",
+      "example": "Please send me the check results no later than Dec 24 (Thu).",
+      "collocations": "no later than noon / no later than Friday"
+    },
+    {
+      "word": "qualified",
+      "pos": "adj.",
+      "meaning": "(교육·자격을) 갖춘",
+      "example": "Only qualified workers may run the snap button machine.",
+      "collocations": "a qualified operator / fully qualified"
+    },
+    {
+      "word": "suspend",
+      "pos": "v.",
+      "meaning": "(잠시) 중지하다, 멈추다",
+      "example": "Please suspend untrained workers from this machine until they finish safety training.",
+      "collocations": "suspend work / temporarily suspend"
+    },
+    {
+      "word": "stand for",
+      "pos": "v.",
+      "meaning": "(약자·표시가) ~를 뜻하다",
+      "example": "What does \"5K\" stand for in the header?",
+      "collocations": "stand for / what ~ stands for"
+    },
+    {
+      "word": "reading",
+      "pos": "n.",
+      "meaning": "(계기의) 측정값, 수치",
+      "example": "Please send me the daily pressure readings from the start of the month until today.",
+      "collocations": "a pressure reading / meter readings"
+    },
+    {
+      "word": "fall behind",
+      "pos": "v.",
+      "meaning": "(일정이) 밀리다, 뒤처지다",
+      "example": "If the upload falls behind again, please tell me the new date first.",
+      "collocations": "fall behind schedule / fall behind on"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "If you don't hear back by ~",
+      "meaning": "~까지 답이 없으면",
+      "skeleton": "내 문장: If they do not reply by that date, follow up once.",
+      "email": "If you don't hear back by that date, please follow up once.",
+      "spoken": "If you don't hear back by Friday, chase them."
+    },
+    {
+      "pattern": "will require approval from ~",
+      "meaning": "~의 승인을 받아야 합니다",
+      "skeleton": "내 문장: From next year, please get the director's approval when you update a policy.",
+      "email": "From next year, any policy update will require approval from the Director.",
+      "spoken": "That'll need the Director's OK."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "구매 처리 절차 지시, 산재 보고 전 점검, 사무직 KPI 검토, 보일러 기록 질문, 재고 파일 업로드 독촉 메일에서 고름."
+}

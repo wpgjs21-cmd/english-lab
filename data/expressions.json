@@ -3978,5 +3978,105 @@
     "learned": "2026-12-21",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "escalate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(해결 안 되는 일을) 윗선에 올리다, 보고하다",
+    "topic": "구매·품의",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "turnaround time",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "처리(완료)까지 걸리는 시간",
+    "topic": "구매·품의",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "no later than",
+    "kind": "단어",
+    "pos": "phr.",
+    "meaning": "늦어도 ~까지",
+    "topic": "회의·대화",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "qualified",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(교육·자격을) 갖춘",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "suspend",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(잠시) 중지하다, 멈추다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "stand for",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(약자·표시가) ~를 뜻하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "reading",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(계기의) 측정값, 수치",
+    "topic": "총무·시설",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "fall behind",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(일정이) 밀리다, 뒤처지다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "If you don't hear back by ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~까지 답이 없으면",
+    "topic": "구매·품의",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "will require approval from ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~의 승인을 받아야 합니다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-22",
+    "wrong": false,
+    "first_used": null
   }
 ]
