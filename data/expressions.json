@@ -4078,5 +4078,105 @@
     "learned": "2026-12-22",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "essential",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "꼭 필요한, 없으면 안 되는",
+    "topic": "구매·품의",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "restrict",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(접근·사용을) 제한하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "specification",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "사양, 규격",
+    "topic": "구매·품의",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "idle",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(기계·인원이) 놀고 있는, 안 쓰는",
+    "topic": "총무·시설",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "duration",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(이어지는) 기간",
+    "topic": "구매·품의",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "take down",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(붙어 있는 것을) 떼다, 내리다",
+    "topic": "총무·시설",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "finding",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(감사·점검의) 지적 사항",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "spot check",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(일부만 골라 보는) 불시 점검, 표본 점검",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "It's hard to ~ without ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~가 없으면 ~하기 어렵습니다",
+    "topic": "구매·품의",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "If it looks like ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~할 것 같으면, ~할 조짐이 보이면",
+    "topic": "수출입·통관",
+    "learned": "2026-12-23",
+    "wrong": false,
+    "first_used": null
   }
 ]

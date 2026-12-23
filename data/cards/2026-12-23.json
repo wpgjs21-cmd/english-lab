@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-23",
+  "weekday": "수",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Please hold off on ~ until ~.",
+        "answer": "~까지 ~는 보류해 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Just a reminder that ~ is due ~.",
+        "answer": "~이 ~까지라는 점 다시 알려 드립니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Below are the options for ~. Please let me know which one works for you by ~.",
+        "answer": "~ 선택지는 아래와 같습니다. ~까지 어느 것이 좋은지 알려 주세요",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "essential",
+      "pos": "adj.",
+      "meaning": "꼭 필요한, 없으면 안 되는",
+      "example": "Please ask the vendor which items are essential and which are optional.",
+      "collocations": "an essential item / essential for"
+    },
+    {
+      "word": "restrict",
+      "pos": "v.",
+      "meaning": "(접근·사용을) 제한하다",
+      "example": "Please restrict access to the meeting room to office staff.",
+      "collocations": "restrict access / restrict A to B"
+    },
+    {
+      "word": "specification",
+      "pos": "n.",
+      "meaning": "사양, 규격",
+      "example": "Please get the door specifications from both suppliers.",
+      "collocations": "product specifications / meet the specification"
+    },
+    {
+      "word": "idle",
+      "pos": "adj.",
+      "meaning": "(기계·인원이) 놀고 있는, 안 쓰는",
+      "example": "Can we use the idle bartack machines before we rent more?",
+      "collocations": "an idle machine / sit idle"
+    },
+    {
+      "word": "duration",
+      "pos": "n.",
+      "meaning": "(이어지는) 기간",
+      "example": "Can we rent the machines only for the duration of this style?",
+      "collocations": "for the duration of / contract duration"
+    },
+    {
+      "word": "take down",
+      "pos": "v.",
+      "meaning": "(붙어 있는 것을) 떼다, 내리다",
+      "example": "Please take down the paper maps from all the racks.",
+      "collocations": "take down a notice / take down a sign"
+    },
+    {
+      "word": "finding",
+      "pos": "n.",
+      "meaning": "(감사·점검의) 지적 사항",
+      "example": "Please fix every finding before the next audit.",
+      "collocations": "an audit finding / a major finding"
+    },
+    {
+      "word": "spot check",
+      "pos": "n.",
+      "meaning": "(일부만 골라 보는) 불시 점검, 표본 점검",
+      "example": "I will do a spot check of the racks at the end of the month.",
+      "collocations": "do a spot check / a random spot check"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "It's hard to ~ without ~",
+      "meaning": "~가 없으면 ~하기 어렵습니다",
+      "skeleton": "내 문장: The work scope is not written, so I cannot compare the two prices.",
+      "email": "It's hard to compare the two prices without a written work scope.",
+      "spoken": "It's hard to compare without the details."
+    },
+    {
+      "pattern": "If it looks like ~",
+      "meaning": "~할 것 같으면, ~할 조짐이 보이면",
+      "skeleton": "내 문장: If the packing is delayed and you think we cannot make it, please let me know right away.",
+      "email": "If it looks like we can't make the cutoff, please let me know right away.",
+      "spoken": "If it looks like we'll be late, call me."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "견적 비교, 장비 임차 검토, 창고 점검 준비, 선적 마감 확인 메일에서 고름."
+}
