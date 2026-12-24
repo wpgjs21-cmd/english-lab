@@ -4178,5 +4178,105 @@
     "learned": "2026-12-23",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "intact",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "손상 없이 온전한",
+    "topic": "수출입·통관",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "dispute",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(주장·청구에) 이의를 제기하다",
+    "topic": "수출입·통관",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "preliminary",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(최종 전의) 예비의, 1차의",
+    "topic": "수출입·통관",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "extension",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(기한) 연장",
+    "topic": "인사·노무",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "achievable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "달성할 수 있는",
+    "topic": "인사·노무",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "step in",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(빈자리·문제에) 대신 나서다",
+    "topic": "인사·노무",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "tally",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(수량·건수를) 집계하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "swap",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(다른 것으로) 바꾸다, 맞바꾸다",
+    "topic": "인사·노무",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I can't accept ~ as it stands",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "지금 상태로는 ~를 받아들일 수 없습니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "How far along are you with ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~는 어디까지 진행됐나요?",
+    "topic": "회의·대화",
+    "learned": "2026-12-24",
+    "wrong": false,
+    "first_used": null
   }
 ]

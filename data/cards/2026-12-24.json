@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-24",
+  "weekday": "목",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "Is there any way (that) ~ can ~?",
+        "answer": "혹시 ~가 ~할 방법이 있을까요?",
+        "flag": "보완"
+      },
+      {
+        "prompt": "accurate",
+        "answer": "(자료·숫자·번역이) 정확한",
+        "flag": "보완"
+      },
+      {
+        "prompt": "clarify",
+        "answer": "명확히 하다, 분명히 설명하다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "intact",
+      "pos": "adj.",
+      "meaning": "손상 없이 온전한",
+      "example": "Please confirm whether the container seal was intact on arrival.",
+      "collocations": "arrive intact / the seal is intact"
+    },
+    {
+      "word": "dispute",
+      "pos": "v.",
+      "meaning": "(주장·청구에) 이의를 제기하다",
+      "example": "If the forwarder disputes our claim, please ask for their evidence.",
+      "collocations": "dispute a claim / dispute a charge"
+    },
+    {
+      "word": "preliminary",
+      "pos": "adj.",
+      "meaning": "(최종 전의) 예비의, 1차의",
+      "example": "Please send a preliminary box sheet today and the final one tomorrow.",
+      "collocations": "a preliminary report / preliminary results"
+    },
+    {
+      "word": "extension",
+      "pos": "n.",
+      "meaning": "(기한) 연장",
+      "example": "There will be no extension, so please send the file by 17:00 today.",
+      "collocations": "ask for an extension / a deadline extension"
+    },
+    {
+      "word": "achievable",
+      "pos": "adj.",
+      "meaning": "달성할 수 있는",
+      "example": "Please set a target that is achievable but not too easy.",
+      "collocations": "an achievable target / realistic and achievable"
+    },
+    {
+      "word": "step in",
+      "pos": "v.",
+      "meaning": "(빈자리·문제에) 대신 나서다",
+      "example": "Who can step in when the payroll staff is on leave?",
+      "collocations": "step in for / step in to help"
+    },
+    {
+      "word": "tally",
+      "pos": "v.",
+      "meaning": "(수량·건수를) 집계하다",
+      "example": "Please tally the stock quantities for each production stage.",
+      "collocations": "tally the results / tally up"
+    },
+    {
+      "word": "swap",
+      "pos": "v.",
+      "meaning": "(다른 것으로) 바꾸다, 맞바꾸다",
+      "example": "Please swap KPI 3 for one that has a 2026 record.",
+      "collocations": "swap A for B / swap shifts"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "I can't accept ~ as it stands",
+      "meaning": "지금 상태로는 ~를 받아들일 수 없습니다",
+      "skeleton": "내 문장: I cannot accept any of the 3 KPIs.",
+      "email": "I can't accept the KPI file as it stands.",
+      "spoken": "I can't accept it as it stands."
+    },
+    {
+      "pattern": "How far along are you with ~?",
+      "meaning": "~는 어디까지 진행됐나요?",
+      "skeleton": "내 문장: How much has been completed so far?",
+      "email": "How far along are you with the trucking process check?",
+      "spoken": "How far along are you?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "사무직 KPI 검토, 운송 절차 점검 독촉, 상차 일정, 재고실사 준비, 견적 확인 메일에서 고름."
+}
