@@ -4278,5 +4278,105 @@
     "learned": "2026-12-24",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "lenient",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(기준·목표가) 느슨한, 너그러운",
+    "topic": "인사·노무",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "stem from",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "~에서 비롯되다, ~이 원인이다",
+    "topic": "본사 보고",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "inadvertently",
+    "kind": "단어",
+    "pos": "adv.",
+    "meaning": "실수로, 의도치 않게",
+    "topic": "총무·시설",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "top up",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(줄어든 만큼) 채워 넣다, 보충하다",
+    "topic": "총무·시설",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "refundable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "환불되는, 돌려받을 수 있는",
+    "topic": "총무·시설",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "circulate",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(문서·공지를) 돌리다, 회람하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "reissue",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(문서를) 다시 발행하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "workload",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "업무량",
+    "topic": "인사·노무",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I see your point about ~, but ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~에 대한 말씀은 이해하지만, ~입니다",
+    "topic": "회의·대화",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Could you take another look at ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~를 다시 한번 검토해 주시겠어요?",
+    "topic": "인사·노무",
+    "learned": "2026-12-25",
+    "wrong": false,
+    "first_used": null
   }
 ]

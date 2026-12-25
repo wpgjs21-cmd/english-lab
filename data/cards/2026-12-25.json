@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-25",
+  "weekday": "금",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "ensure",
+        "answer": "반드시 ~하도록 하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "allowance",
+        "answer": "허용량, 한도",
+        "flag": "보완"
+      },
+      {
+        "prompt": "In case ~, please ~.",
+        "answer": "~할 경우에는 ~해 주세요",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "lenient",
+      "pos": "adj.",
+      "meaning": "(기준·목표가) 느슨한, 너그러운",
+      "example": "The target is too lenient, so please set it a little higher.",
+      "collocations": "a lenient target / too lenient"
+    },
+    {
+      "word": "stem from",
+      "pos": "v.",
+      "meaning": "~에서 비롯되다, ~이 원인이다",
+      "example": "Most of the differences stem from two different accounting rules.",
+      "collocations": "stem from a mistake / problems that stem from"
+    },
+    {
+      "word": "inadvertently",
+      "pos": "adv.",
+      "meaning": "실수로, 의도치 않게",
+      "example": "The new firewall rule inadvertently blocked the backup.",
+      "collocations": "inadvertently delete / inadvertently leave out"
+    },
+    {
+      "word": "top up",
+      "pos": "v.",
+      "meaning": "(줄어든 만큼) 채워 넣다, 보충하다",
+      "example": "Can we top up the pump coolant ourselves?",
+      "collocations": "top up the oil / top up the stock"
+    },
+    {
+      "word": "refundable",
+      "pos": "adj.",
+      "meaning": "환불되는, 돌려받을 수 있는",
+      "example": "Please check whether the apartment deposit is refundable.",
+      "collocations": "a refundable deposit / fully refundable"
+    },
+    {
+      "word": "circulate",
+      "pos": "v.",
+      "meaning": "(문서·공지를) 돌리다, 회람하다",
+      "example": "Please circulate the audit notice to all team leaders today.",
+      "collocations": "circulate a notice / circulate the minutes"
+    },
+    {
+      "word": "reissue",
+      "pos": "v.",
+      "meaning": "(문서를) 다시 발행하다",
+      "example": "Please reissue the notice with the correct name and title.",
+      "collocations": "reissue an invoice / reissue a document"
+    },
+    {
+      "word": "workload",
+      "pos": "n.",
+      "meaning": "업무량",
+      "example": "Her workload is heavy at the end of the month.",
+      "collocations": "a heavy workload / share the workload"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "I see your point about ~, but ~",
+      "meaning": "~에 대한 말씀은 이해하지만, ~입니다",
+      "skeleton": "내 문장: I understand that she needs data from other teams. But getting the data on time is also part of her effort.",
+      "email": "I see your point about the late data, but getting it on time is part of the job.",
+      "spoken": "I see your point, but we still need it on time."
+    },
+    {
+      "pattern": "Could you take another look at ~?",
+      "meaning": "~를 다시 한번 검토해 주시겠어요?",
+      "skeleton": "내 문장: Please think about the target one more time.",
+      "email": "Could you take another look at the closing target?",
+      "spoken": "Could you take another look at it?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "사무직 KPI 검토, 서류 재발행, 숙소 계약, 설비 점검, 백업 확인 메일에서 고름."
+}
