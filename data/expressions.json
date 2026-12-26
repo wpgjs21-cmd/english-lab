@@ -4378,5 +4378,105 @@
     "learned": "2026-12-25",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "retention",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "(직원의) 정착, 남아 있는 비율",
+    "topic": "인사·노무",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "interim",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "임시의, (교체 전) 그동안의",
+    "topic": "총무·시설",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "discontinued",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "단종된, 더 이상 생산하지 않는",
+    "topic": "총무·시설",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "settle on",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(고민 끝에) ~로 정하다",
+    "topic": "인사·노무",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "come up with",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(안·생각을) 내놓다, 찾아내다",
+    "topic": "인사·노무",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "sign off on",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "최종 승인하다",
+    "topic": "회의·대화",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "sort out",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(문제를) 해결하다, 정리하다",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "heads-up",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "미리 알려 줌, 사전 알림",
+    "topic": "회의·대화",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "Before we commit to ~,",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~로 확정하기 전에 (먼저 ~하고 싶습니다)",
+    "topic": "구매·품의",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "I'd like to revisit ~",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~를 다시 짚어 보고(논의하고) 싶습니다",
+    "topic": "인사·노무",
+    "learned": "2026-12-26",
+    "wrong": false,
+    "first_used": null
   }
 ]

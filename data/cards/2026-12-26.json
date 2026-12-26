@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-26",
+  "weekday": "토",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "historical",
+        "answer": "과거의, 이전 기간의",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Please note that ~.",
+        "answer": "~라는 점 참고해 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "We have decided to ~ instead of ~.",
+        "answer": "~ 대신 ~하기로 했습니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "retention",
+      "pos": "n.",
+      "meaning": "(직원의) 정착, 남아 있는 비율",
+      "example": "Only 50% of new sewers stayed 3 months, so retention is our main problem.",
+      "collocations": "retention rate / improve retention"
+    },
+    {
+      "word": "interim",
+      "pos": "adj.",
+      "meaning": "임시의, (교체 전) 그동안의",
+      "example": "What interim measure can we use at night until the new alarm is installed?",
+      "collocations": "an interim measure / in the interim"
+    },
+    {
+      "word": "discontinued",
+      "pos": "adj.",
+      "meaning": "단종된, 더 이상 생산하지 않는",
+      "example": "The supplier said our alarm model is discontinued.",
+      "collocations": "a discontinued model / be discontinued"
+    },
+    {
+      "word": "settle on",
+      "pos": "v.",
+      "meaning": "(고민 끝에) ~로 정하다",
+      "example": "Please settle on a new KPI 2 with the team leader by Saturday.",
+      "collocations": "settle on a target / settle on a date"
+    },
+    {
+      "word": "come up with",
+      "pos": "v.",
+      "meaning": "(안·생각을) 내놓다, 찾아내다",
+      "example": "She could not come up with a new KPI on her own.",
+      "collocations": "come up with an idea / come up with a plan"
+    },
+    {
+      "word": "sign off on",
+      "pos": "v.",
+      "meaning": "최종 승인하다",
+      "example": "I signed off on KPI 1 and 3, so only KPI 2 is left.",
+      "collocations": "sign off on a plan / sign off on the budget"
+    },
+    {
+      "word": "sort out",
+      "pos": "v.",
+      "meaning": "(문제를) 해결하다, 정리하다",
+      "example": "Please sort out the security guards' documents before the audit.",
+      "collocations": "sort out a problem / get it sorted out"
+    },
+    {
+      "word": "heads-up",
+      "pos": "n.",
+      "meaning": "미리 알려 줌, 사전 알림",
+      "example": "Thanks for the heads-up about the 2G shutdown.",
+      "collocations": "give someone a heads-up / a quick heads-up"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "Before we commit to ~,",
+      "meaning": "~로 확정하기 전에",
+      "skeleton": "내 문장: Before we decide, I would like to know more about this supplier.",
+      "email": "Before we commit to this supplier, I'd like to see their wood yard.",
+      "spoken": "Let's not commit yet. I want to see the yard first."
+    },
+    {
+      "pattern": "I'd like to revisit ~",
+      "meaning": "~를 다시 짚어 보고 싶습니다",
+      "skeleton": "내 문장: I confirmed the KPI today, but I changed my mind after seeing the list.",
+      "email": "I'd like to revisit the KPI after seeing the list.",
+      "spoken": "Can we revisit the KPI?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(직원 KPI 검토, 연료 업체 확인, 경보기 고장)과 받은 회신에서 고름."
+}
