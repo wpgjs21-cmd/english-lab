@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-28",
+  "weekday": "월",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "reconcile",
+        "answer": "(두 자료를) 맞춰 보다, 대사하다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "sufficient",
+        "answer": "충분한",
+        "flag": "보완"
+      },
+      {
+        "prompt": "designated",
+        "answer": "지정된",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "firm",
+      "pos": "adj.",
+      "meaning": "확정된, 바뀌지 않는",
+      "example": "The deadline is firm: Monday 17:00.",
+      "collocations": "a firm deadline / a firm date"
+    },
+    {
+      "word": "fall short of",
+      "pos": "v.",
+      "meaning": "(기대·목표에) 못 미치다",
+      "example": "KPI 2 falls short of what I expect from a team leader.",
+      "collocations": "fall short of the target / fall short of expectations"
+    },
+    {
+      "word": "preventive",
+      "pos": "adj.",
+      "meaning": "예방의, 미리 막는",
+      "example": "The OT warning list is a preventive step, not just a report.",
+      "collocations": "preventive action / preventive maintenance"
+    },
+    {
+      "word": "alongside",
+      "pos": "prep.",
+      "meaning": "~와 함께, ~와 병행해서",
+      "example": "Please send the stock list alongside the goods receipt notes.",
+      "collocations": "alongside the report / work alongside"
+    },
+    {
+      "word": "mismatch",
+      "pos": "n.",
+      "meaning": "불일치, 서로 안 맞는 것",
+      "example": "We found many mismatches between the racks and the stock system.",
+      "collocations": "a mismatch between A and B / fix the mismatches"
+    },
+    {
+      "word": "evidence",
+      "pos": "n.",
+      "meaning": "증빙, 근거 자료",
+      "example": "I can't accept 4 days without evidence from the system.",
+      "collocations": "supporting evidence / evidence of"
+    },
+    {
+      "word": "workable",
+      "pos": "adj.",
+      "meaning": "(현장에서) 실제로 쓸 수 있는",
+      "example": "Is this rack tag workable for the packing team?",
+      "collocations": "a workable plan / a workable solution"
+    },
+    {
+      "word": "legible",
+      "pos": "adj.",
+      "meaning": "(글씨가) 알아볼 수 있는",
+      "example": "Please make sure the handwritten quantities are legible.",
+      "collocations": "clearly legible / legible handwriting"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "As mentioned in my e-mail of ~,",
+      "meaning": "지난 ~ 메일에서 말씀드린 대로",
+      "skeleton": "내 문장: As I asked in my email last week, please add one line on how goods in and out after the count will be reflected.",
+      "email": "As mentioned in my e-mail of Dec 23, please add one line on goods in and out after the count.",
+      "spoken": "Like I said in my last e-mail, please add that line."
+    },
+    {
+      "pattern": "What is the basis for ~?",
+      "meaning": "~의 근거(출처)가 무엇인가요?",
+      "skeleton": "내 문장: Where did the book quantities for materials come from? Customs balance or warehouse data?",
+      "email": "What is the basis for the book quantities: the customs balance or the warehouse data?",
+      "spoken": "Where's this number from?"
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(KPI 확정·반려, 실사 재고 목록 질의, 랙 수량표)과 받은 회신에서 고름."
+}

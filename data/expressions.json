@@ -4478,5 +4478,105 @@
     "learned": "2026-12-26",
     "wrong": false,
     "first_used": null
+  },
+  {
+    "expression": "firm",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "확정된, 바뀌지 않는",
+    "topic": "회의·대화",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "fall short of",
+    "kind": "단어",
+    "pos": "v.",
+    "meaning": "(기대·목표에) 못 미치다",
+    "topic": "인사·노무",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "preventive",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "예방의, 미리 막는",
+    "topic": "인사·노무",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "alongside",
+    "kind": "단어",
+    "pos": "prep.",
+    "meaning": "~와 함께, ~와 병행해서",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "mismatch",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "불일치, 서로 안 맞는 것",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "evidence",
+    "kind": "단어",
+    "pos": "n.",
+    "meaning": "증빙, 근거 자료",
+    "topic": "인사·노무",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "workable",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(현장에서) 실제로 쓸 수 있는",
+    "topic": "총무·시설",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "legible",
+    "kind": "단어",
+    "pos": "adj.",
+    "meaning": "(글씨가) 알아볼 수 있는",
+    "topic": "총무·시설",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "As mentioned in my e-mail of ~,",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "지난 ~ 메일에서 말씀드린 대로",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
+  },
+  {
+    "expression": "What is the basis for ~?",
+    "kind": "패턴",
+    "pos": "",
+    "meaning": "~의 근거(출처)가 무엇인가요?",
+    "topic": "컴플라이언스·감사",
+    "learned": "2026-12-28",
+    "wrong": false,
+    "first_used": null
   }
 ]
