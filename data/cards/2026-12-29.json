@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-29",
+  "weekday": "화",
+  "note": "",
+  "routine": "새 단어 6분(예문 소리 내어 2번) → 패턴 5분(바꾼 문장을 소리 내어 3번, 굵은 부분은 통째로) → 보완 3분(옮겨 적기) → 오늘의 점검 10개 5분 → 오늘 쓸 패턴을 실제 메일 한 통에 쓰기",
+  "scorecard": null,
+  "review": {
+    "title": "보완: 지난번에 놓친 표현",
+    "items": [
+      {
+        "prompt": "I didn't mean ~. What I need is ~.",
+        "answer": "~하라는 뜻은 아니었습니다. 제가 필요한 건 ~입니다",
+        "flag": "보완"
+      },
+      {
+        "prompt": "Please note that ~.",
+        "answer": "~라는 점 참고해 주세요",
+        "flag": "보완"
+      },
+      {
+        "prompt": "We have decided to ~ instead of ~.",
+        "answer": "~ 대신 ~하기로 했습니다",
+        "flag": "보완"
+      }
+    ]
+  },
+  "cover_practice": [],
+  "words": [
+    {
+      "word": "reinstate",
+      "pos": "v.",
+      "meaning": "다시 넣다, 원래대로 되살리다",
+      "example": "Please reinstate the old clause in the new contract.",
+      "collocations": "reinstate a clause / reinstate the old rule"
+    },
+    {
+      "word": "lump sum",
+      "pos": "n.",
+      "meaning": "일시불, 한 번에 내는 금액",
+      "example": "We will not pay the full year as a lump sum.",
+      "collocations": "a lump-sum payment / pay in a lump sum"
+    },
+    {
+      "word": "notice period",
+      "pos": "n.",
+      "meaning": "(계약 해지) 예고 기간",
+      "example": "The contract can be ended with a 30-day notice period.",
+      "collocations": "a 30-day notice period / give notice"
+    },
+    {
+      "word": "capture",
+      "pos": "v.",
+      "meaning": "(숫자·지표가) 제대로 담아내다, 보여 주다",
+      "example": "This rate does not capture how well we recruit.",
+      "collocations": "capture the result / capture the problem"
+    },
+    {
+      "word": "prior to",
+      "pos": "prep.",
+      "meaning": "~ 전에, ~ 이전의",
+      "example": "Every request prior to the cut-off date was filled.",
+      "collocations": "prior to the meeting / prior to signing"
+    },
+    {
+      "word": "unchanged",
+      "pos": "adj.",
+      "meaning": "바뀌지 않은, 그대로인",
+      "example": "The approval steps remain unchanged.",
+      "collocations": "remain unchanged / leave unchanged"
+    },
+    {
+      "word": "access",
+      "pos": "v.",
+      "meaning": "(파일·시스템에) 들어가다, 열다",
+      "example": "Please tell me if you cannot access the shared file.",
+      "collocations": "access the file / have access to"
+    },
+    {
+      "word": "drop",
+      "pos": "v.",
+      "meaning": "(항목·조건을) 빼다",
+      "example": "Please drop the advance payment from the contract.",
+      "collocations": "drop a condition / drop the item"
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "is already covered by ~",
+      "meaning": "이미 ~에 포함돼 있습니다",
+      "skeleton": "내 문장: Hiring speed is already measured in another KPI.",
+      "email": "Hiring speed is already covered by another KPI.",
+      "spoken": "KPI 3 already has that."
+    },
+    {
+      "pattern": "Let me know if you have any trouble ~ing",
+      "meaning": "~하는 데 문제가 있으면 알려 주세요",
+      "skeleton": "내 문장: Please tell me if you cannot open the file.",
+      "email": "Let me know if you have any trouble opening the file.",
+      "spoken": "Any trouble opening it, just tell me."
+    }
+  ],
+  "rewrite": {
+    "original": "",
+    "improved": "",
+    "note": ""
+  },
+  "source": "보낸 메일(채용 KPI 반려, 폐기물 계약 수정 요청, 공유 파일 안내)에서 고름"
+}
